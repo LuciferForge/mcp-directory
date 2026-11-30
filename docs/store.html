@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Protodex Storefront — MCP Toolkits, Datasets & Agent APIs</title>
+  <meta name="description" content="Production MCP starter kits, verified Cursor/Claude stack packs, 31,500+ MCP ecosystem datasets, and machine-readable AI security attestation APIs." />
+  <script async defer src="https://scripts.simpleanalyticscdn.com/latest.js"></script>
+  <style>
+    :root { --bg:#070b12; --card:#0f1724; --border:#1e293b; --text:#e2e8f0; --muted:#94a3b8; --accent:#2dd9e0; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { background:var(--bg); color:var(--text); font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif; line-height:1.6; padding:2rem 1rem; }
+    .wrap { max-width:1100px; margin:0 auto; }
+    header { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:1rem; margin-bottom:2.5rem; border-bottom:1px solid var(--border); padding-bottom:1.2rem; }
+    a { color:var(--accent); text-decoration:none; }
+    h1 { font-size:2rem; margin-bottom:0.5rem; }
+    .sub { color:var(--muted); max-width:740px; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:1.25rem; margin-top:2rem; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:12px; padding:1.4rem; display:flex; flex-direction:column; justify-content:space-between; }
+    .tag { display:inline-block; font-size:0.75rem; padding:0.2rem 0.55rem; border-radius:999px; background:rgba(45,217,224,0.12); color:var(--accent); margin-bottom:0.75rem; }
+    .card h2 { font-size:1.15rem; margin-bottom:0.5rem; }
+    .card p { color:var(--muted); font-size:0.92rem; margin-bottom:1.2rem; }
+    .foot { display:flex; justify-content:space-between; align-items:center; border-top:1px solid var(--border); padding-top:0.9rem; }
+    .price { font-weight:700; font-size:1.1rem; }
+    .btn { background:var(--accent); color:#041016; font-weight:600; padding:0.45rem 0.9rem; border-radius:8px; font-size:0.88rem; }
+    .endpoints { margin-top:3rem; background:var(--card); border:1px solid var(--border); border-radius:12px; padding:1.5rem; }
+    code { background:#06090f; padding:0.15rem 0.4rem; border-radius:4px; color:var(--accent); font-size:0.88rem; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div><strong>PROTODEX.IO</strong> — Developer &amp; AI Agent Storefront</div>
+      <nav style="display:flex;gap:1.2rem;">
+        <a href="/">Directory</a>
+        <a href="/audit.html">Security Audit</a>
+        <a href="/submit.html">Sponsor ($49/wk)</a>
+        <a href="/v1/openapi.json">OpenAPI</a>
+      </nav>
+    </header>
+
+    <h1>Verified MCP Toolkits, Datasets &amp; Agent APIs</h1>
+    <p class="sub">Built for both human engineers and autonomous AI agents. Skip broken READMEs, verify server safety in 1 API call, or download the full 31,500+ MCP ecosystem dataset.</p>
+
+    <div class="grid">
+      <div class="card">
+        <div><span class="tag">Human + Research Agent</span><h2>31,500+ MCP Ecosystem Dataset</h2><p>Complete CSV, SQLite &amp; JSON export of 31,450+ MCP servers with stars, categories, languages, and security scores.</p></div>
+        <div class="foot"><span class="price">$29</span><a class="btn" href="https://manja8.gumroad.com/l/zcyee">Get Dataset</a></div>
+      </div>
+      <div class="card">
+        <div><span class="tag">Coding Agent + Dev</span><h2>Production MCP Starter Kit</h2><p>Battle-tested Python &amp; TypeScript MCP server boilerplate with auth, logging, Docker, and Streamable HTTP.</p></div>
+        <div class="foot"><span class="price">$39</span><a class="btn" href="https://manja8.gumroad.com/l/bsboqh">Get Starter Kit</a></div>
+      </div>
+      <div class="card">
+        <div><span class="tag">Quant + Trading Agent</span><h2>Polymarket Strategies Bundle</h2><p>Multi-risk quantitative prediction market strategies and agent tooling paired with our Polymarket dataset.</p></div>
+        <div class="foot"><span class="price">$39</span><a class="btn" href="https://manja8.gumroad.com/l/ntdiq">Get Bundle</a></div>
+      </div>
+      <div class="card">
+        <div><span class="tag">Frontend + Founder</span><h2>Protodex UI Studio (48+ Templates)</h2><p>Raycast HUD, Quant Terminals, Cyberpunk &amp; Swiss Minimalist Tailwind templates + Antigravity skill.</p></div>
+        <div class="foot"><span class="price">$39</span><a class="btn" href="https://manja8.gumroad.com/l/lntzuo">Get UI Studio</a></div>
+      </div>
+      <div class="card">
+        <div><span class="tag">Enterprise + Security Agent</span><h2>ClawGuard-Enterprise Pro</h2><p>Sub-1ms autonomous AI security platform with runtime guardrails against prompt injection &amp; untrusted MCPs.</p></div>
+        <div class="foot"><span class="price">$199</span><a class="btn" href="https://manja8.gumroad.com/l/zeyfad">Get Enterprise</a></div>
+      </div>
+      <div class="card">
+        <div><span class="tag">B2B Sponsor</span><h2>Featured Protodex Spotlight</h2><p>Pin your MCP server at the top of its category and homepage for developers configuring Cursor &amp; Claude.</p></div>
+        <div class="foot"><span class="price">$49/wk</span><a class="btn" href="/submit.html">Book Slot</a></div>
+      </div>
+    </div>
+
+    <div class="endpoints">
+      <h2 style="margin-bottom:0.8rem;">Live Machine-Readable Endpoints (For AI Agents)</h2>
+      <ul style="list-style:none;display:grid;gap:0.5rem;">
+        <li>• <code>GET /llms.txt</code> — AI-agent discovery &amp; conversion manifest</li>
+        <li>• <code>GET /.well-known/agent-card.json</code> — Structured agent capability card</li>
+        <li>• <code>GET /v1/openapi.json</code> — OpenAPI 3.1 schema for AegisMesh Security Attestations</li>
+        <li>• <code>GET /v1/attest/{slug}.json</code> — Pre-flight security verdict for top 1,000 MCP servers</li>
+        <li>• <code>GET /v1/registry/enterprise-verified.json</code> — Strict green-band 500-server enterprise feed</li>
+        <li>• <code>GET /v1/datasets/mcp-top100.json</code> — Free 100-server sample dataset JSON/CSV</li>
+        <li>• <code>GET /v1/router/recommend.json</code> — Intent-to-MCP routing matrix</li>
+        <li>• <code>GET /v1/products.json</code> — Full machine-readable product catalog</li>
+      </ul>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,16 @@
+{
+  "schema": "protodex.products.v1",
+  "storefront_url": "https://protodex.io/store.html",
+  "products": [
+    {"id": "stack-pack", "name": "Cursor & Claude Verified MCP Stack Pack", "price_usd": 19, "artifact": "products/protodex-verified-mcp-stack-pack.zip", "audience": ["human", "coding_agent"]},
+    {"id": "aegismesh-api", "name": "AegisMesh Pre-Flight Security Attestation API", "price_usd": 0, "pro_upgrade_usd": 199, "endpoint": "https://protodex.io/v1/attest/index.json", "audience": ["ai_agent", "security_agent"]},
+    {"id": "mcpify-skill", "name": "MCP-ify Any API (OpenAPI -> FastMCP Skill & CLI)", "price_usd": 19, "artifact": "products/protodex-mcpify-skill.zip", "audience": ["human", "coding_agent"]},
+    {"id": "dataset-31k", "name": "The 31,500+ MCP Server Ecosystem Dataset (CSV, SQLite & JSON)", "price_usd": 29, "sample_endpoint": "https://protodex.io/v1/datasets/mcp-top100.json", "checkout_url": "https://manja8.gumroad.com/l/zcyee", "audience": ["human", "research_agent"]},
+    {"id": "polymarket-quant", "name": "Polymarket Prediction Trading Strategies & Quant Starter", "price_usd": 39, "checkout_url": "https://manja8.gumroad.com/l/ntdiq", "audience": ["human", "quant_agent"]},
+    {"id": "enterprise-registry", "name": "Enterprise Malware-Free MCP Registry Feed", "price_usd": 49, "endpoint": "https://protodex.io/v1/registry/enterprise-verified.json", "audience": ["enterprise", "ai_agent"]},
+    {"id": "creator-leads", "name": "Top 500 MCP Creator & DevRel Lead List", "price_usd": 49, "artifact": "products/protodex-creator-leads-top500.csv", "audience": ["b2b_founder", "growth_agent"]},
+    {"id": "protodex-doctor", "name": "protodex-doctor MCP Config Validator & Security CLI", "price_usd": 15, "artifact": "products/protodex-doctor.zip", "audience": ["human", "coding_agent"]},
+    {"id": "whitelabel-portal", "name": "White-Label Internal MCP Directory Portal Kit", "price_usd": 79, "artifact": "products/protodex-whitelabel-portal.zip", "audience": ["enterprise", "platform_team"]},
+    {"id": "starter-kit", "name": "Production MCP Server Starter Kit (Python & TypeScript)", "price_usd": 39, "checkout_url": "https://manja8.gumroad.com/l/bsboqh", "audience": ["human", "coding_agent"]}
+  ]
+}

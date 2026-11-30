@@ -1,0 +1,909 @@
+{
+  "schema": "protodex.dataset.sample.v1",
+  "generated_at": "2026-11-30T16:02:35.074366+00:00",
+  "sample_count": 100,
+  "full_dataset_count": 31453,
+  "full_dataset_url": "https://manja8.gumroad.com/l/zcyee",
+  "servers": [
+    {
+      "repo": "n8n-io/n8n",
+      "name": "n8n",
+      "category": "API Integration",
+      "stars": 210079,
+      "language": "TypeScript",
+      "security_band": "green",
+      "url": "https://protodex.io/servers/n8n-io-n8n.html"
+    },
+    {
+      "repo": "google-gemini/gemini-cli",
+      "name": "gemini-cli",
+      "category": "AI/LLM",
+      "stars": 97650,
+      "language": "TypeScript",
+      "security_band": "green",
+      "url": "https://protodex.io/servers/google-gemini-gemini-cli.html"
+    },
+    {
+      "repo": "punkpeye/awesome-mcp-servers",
+      "name": "awesome-mcp-servers",
+      "category": "Browser/Web",
+      "stars": 83047,
+      "language": "",
+      "security_band": "green",
+      "url": "https://protodex.io/servers/punkpeye-awesome-mcp-servers.html"
+    },
+    {
+      "repo": "modelcontextprotocol/servers",
+      "name": "servers",
+      "category": "Memory/Knowledge",
+      "stars": 81044,
+      "language": "TypeScript",
+      "security_band": "red",
+      "url": "https://protodex.io/servers/modelcontextprotocol-servers.html"
+    },
+    {
+      "repo": "koala73/worldmonitor",
+      "name": "worldmonitor",
+      "category": "Browser/Web",
+      "stars": 61393,
+      "language": "TypeScript",
+      "security_band": "green",
+      "url": "https://protodex.io/servers/koala73-worldmonitor.html"
+    },
+    {
+      "repo": "zylon-ai/private-gpt",
+      "name": "private-gpt",
+      "category": "AI/LLM",
+      "stars": 57316,
+      "language": "Python",
+      "security_band": "red",
+      "url": "https://protodex.io/servers/zylon-ai-private-gpt.html"
+    },
+    {
+      "repo": "upstash/context7",
+      "name": "context7",
+      "category": "AI/LLM",
+      "stars": 48981,
+      "language": "TypeScript",
+      "security_band": "red",
+      "url": "https://protodex.io/servers/upstash-context7.html"
+    },
+    {
+      "repo": "sansan0/TrendRadar",
+      "name": "TrendRadar",
+      "category": "Communication",
+      "stars": 48893,
+      "language": "Python",
+      "security_band": "red",
+      "url": "https://protodex.io/servers/sansan0-trendradar.html"
+    },
+    {
+      "repo": "headroomlabs-ai/headroom",
+      "name": "headroom",
+      "category": "AI/LLM",
+      "stars": 47039,
+      "language": "Python",
+      "security_band": "green",
+      "url": "https://protodex.io/servers/headroomlabs-ai-headroom.html"
+    },
+    {
+      "repo": "HKUDS/nanobot",
+      "name": "nanobot",
+      "category": "AI/LLM",
+      "stars": 46304,
+      "language": "Python",
+      "security_band": "green",
+      "url": "https://protodex.io/servers/hkuds-nanobot.html"
+    },
+    {
+      "repo": "BerriAI/litellm",
+      "name": "litellm",
+      "category": "AI/LLM",
+      "stars": 43693,
+      "language": "Python",
+      "security_band": "green",
+      "url": "https://protodex.io/servers/berriai-litellm.html"
+    },
+    {
+      "repo": "mudler/LocalAI",
+      "name": "LocalAI",
+      "category": "AI/LLM",
+      "stars": 43572,
+      "language": "Go",
+      "security_band": "green",
+      "url": "https://protodex.io/servers/mudler-localai.html"
+    },
+    {
+      "repo": "sickn33/agentic-awesome-skills",
+      "name": "agentic-awesome-skills",
+      "category": "AI/LLM",
+      "stars": 43542,
+      "language": "Python",
+      "security_band": "green",
+      "url": "https://protodex.io/servers/sickn33-agentic-awesome-skills.html"
+    },
+    {
+      "repo": "reactive-resume/reactive-resume",
+      "name": "reactive-resume",
+      "category": "AI/LLM",
+      "stars": 42535,
+      "language": "TypeScript",
+      "security_band": "green",
+      "url": "https://protodex.io/servers/reactive-resume-reactive-resume.html"
+    },
+    {
+      "repo": "reactive-resume/app",
+      "name": "app",
+      "category": "AI/LLM",
+      "stars": 42492,
+      "language": "TypeScript",
+      "security_band": "green",
+      "url": "https://protodex.io/servers/reactive-resume-app.html"
+    },
+    {
+      "repo": "amruthpillai/reactive-resume",
+      "name": "reactive-resume",
+      "category": "Browser/Web",
+      "stars": 41006,
+      "language": "TypeScript",
+      "security_band": "green",
+      "url": "https://protodex.io/servers/amruthpillai-reactive-resume.html"
+    },
+    {
+      "repo": "danny-avila/LibreChat",
+      "name": "LibreChat",
+      "category": "AI/LLM",
+      "stars": 34620,
+      "language": "TypeScript",
+      "security_band": "green",
+      "url": "https://protodex.io/servers/danny-avila-librechat.html"
+    },
+    {
+      "repo": "PDFMathTranslate/PDFMathTranslate",
+      "name": "PDFMathTranslate",
+      "category": "AI/LLM",
+      "stars": 32239,
+      "language": "Python",
+      "security_band": "red",
+      "url": "https://protodex.io/servers/pdfmathtranslate-pdfmathtranslate.html"
+    },
+    {
+      "repo": "feder-cr/AIHawk",
+      "name": "AIHawk",
+      "category": "AI/LLM",
+      "stars": 30309,
+      "language": "Python",
+      "security_band": "red",
+      "url": "https://protodex.io/servers/feder-cr-aihawk.html"
+    },
+    {
+      "repo": "D4Vinci/Scrapling",
+      "name": "Scrapling",
+      "category": "Browser/Web",
+      "stars": 29422,
+      "language": "Python",
+      "security_band": "red",
+      "url": "https://protodex.io/servers/d4vinci-scrapling.html"
+    },
+    {
+      "repo": "ChromeDevTools/chrome-devtools-mcp",
+      "name": "chrome-devtools-mcp",
+      "category": "Browser/Web",
+      "stars": 28899,
+      "language": "TypeScript",
+      "security_band": "red",
+      "url": "https://protodex.io/servers/chromedevtools-chrome-devtools-mcp.html"
+    },
+    {
+      "repo": "microsoft/playwright-mcp",
+      "name": "playwright-mcp",
+      "category": "Browser/Web",
+      "stars": 28861,
+      "language": "TypeScript",
+      "security_band": "green",
+      "url": "https://protodex.io/servers/microsoft-playwright-mcp.html"
+    },
+    {
+      "repo": "bytedance/UI-TARS-desktop",
+      "name": "UI-TARS-desktop",
+      "category": "AI/LLM",
+      "stars": 28820,
+      "language": "TypeScript",
+      "security_band": "green",
+      "url": "https://protodex.io/servers/bytedance-ui-tars-desktop.html"
+    },
+    {
+      "repo": "github/github-mcp-server",
+      "name": "github-mcp-server",
+      "category": "AI/LLM",
+      "stars": 27878,
+      "language": "Go",
+      "security_band": "red",
+      "url": "https://protodex.io/servers/github-github-mcp-server.html"
+    },
+    {
+      "repo": "assafelovic/gpt-researcher",
+      "name": "gpt-researcher",
+      "category": "AI/LLM",
+      "stars": 25718,
+      "language": "Python",
+      "security_band": "red",
+      "url": "https://protodex.io/servers/assafelovic-gpt-researcher.html"
+    },
+    {
+      "repo": "MCPBlender/blender-mcp",
+      "name": "blender-mcp",
+      "category": "AI/LLM",
+      "stars": 25635,
+      "language": "Python",
+      "security_band": "yellow",
+      "url": "https://protodex.io/servers/mcpblender-blender-mcp.html"
+    },
+    {
+      "repo": "78/xiaozhi-esp32",
+      "name": "xiaozhi-esp32",
+      "category": "Communication",
+      "stars": 24725,
+      "language": "C++",
+      "security_band": "green",
+      "url": "https://protodex.io/servers/78-xiaozhi-esp32.html"
+    },
+    {
+      "repo": "PrefectHQ/fastmcp",
+      "name": "fastmcp",
+      "category": "AI/LLM",
+      "stars": 23664,
+      "language": "Python",
+      "security_band": "green",
+      "url": "https://protodex.io/servers/prefecthq-fastmcp.html"
+    },
+    {
+      "repo": "ahujasid/blender-mcp",
+      "name": "blender-mcp",
+      "category": "AI/LLM",
+      "stars": 22922,
+      "language": "Python",
+      "security_band": "yellow",
+      "url": "https://protodex.io/servers/ahujasid-blender-mcp.html"
+    },
+    {
+      "repo": "pascalorg/editor",
+      "name": "editor",
+      "category": "Browser/Web",
+      "stars": 22905,
+      "language": "TypeScript",
+      "security_band": "green",
+      "url": "https://protodex.io/servers/pascalorg-editor.html"
+    },
+    {
+      "repo": "modelcontextprotocol/python-sdk",
+      "name": "python-sdk",
+      "category": "Code/Dev Tools",
+      "stars": 22124,
+      "language": "Python",
+      "security_band": "red",
+      "url": "https://protodex.io/servers/modelcontextprotocol-python-sdk.html"
+    },
+    {
+      "repo": "oraios/serena",
+      "name": "serena",
+      "category": "AI/LLM",
+      "stars": 21489,
+      "language": "Python",
+      "security_band": "red",
+      "url": "https://protodex.io/servers/oraios-serena.html"
+    },
+    {
+      "repo": "activepieces/activepieces",
+      "name": "activepieces",
+      "category": "AI/LLM",
+      "stars": 21206,
+      "language": "TypeScript",
+      "security_band": "green",
+      "url": "https://protodex.io/servers/activepieces-activepieces.html"
+    },
+    {
+      "repo": "ruvnet/ruflo",
+      "name": "ruflo",
+      "category": "AI/LLM",
+      "stars": 20955,
+      "language": "TypeScript",
+      "security_band": "green",
+      "url": "https://protodex.io/servers/ruvnet-ruflo.html"
+    },
+    {
+      "repo": "1Panel-dev/MaxKB",
+      "name": "MaxKB",
+      "category": "AI/LLM",
+      "stars": 20333,
+      "language": "Python",
+      "security_band": "red",
+      "url": "https://protodex.io/servers/1panel-dev-maxkb.html"
+    },
+    {
+      "repo": "Evil0ctal/Douyin_TikTok_Download_API",
+      "name": "Douyin_TikTok_Download_API",
+      "category": "Database",
+      "stars": 20074,
+      "language": "Python",
+      "security_band": "green",
+      "url": "https://protodex.io/servers/evil0ctal-douyin_tiktok_download_api.html"
+    },
+    {
+      "repo": "tirth8205/code-review-graph",
+      "name": "code-review-graph",
+      "category": "AI/LLM",
+      "stars": 17386,
+      "language": "Python",
+      "security_band": "green",
+      "url": "https://protodex.io/servers/tirth8205-code-review-graph.html"
+    },
+    {
+      "repo": "nukeop/nuclear",
+      "name": "nuclear",
+      "category": "Other",
+      "stars": 17284,
+      "language": "TypeScript",
+      "security_band": "green",
+      "url": "https://protodex.io/servers/nukeop-nuclear.html"
+    },
+    {
+      "repo": "modelscope/FunASR",
+      "name": "FunASR",
+      "category": "AI/LLM",
+      "stars": 16247,
+      "language": "Python",
+      "security_band": "green",
+      "url": "https://protodex.io/servers/modelscope-funasr.html"
+    },
+    {
+      "repo": "budtmo/docker-android",
+      "name": "docker-android",
+      "category": "DevOps",
+      "stars": 15800,
+      "language": "Python",
+      "security_band": "red",
+      "url": "https://protodex.io/servers/budtmo-docker-android.html"
+    },
+    {
+      "repo": "microsoft/mcp-for-beginners",
+      "name": "mcp-for-beginners",
+      "category": "AI/LLM",
+      "stars": 15382,
+      "language": "Jupyter Notebook",
+      "security_band": "green",
+      "url": "https://protodex.io/servers/microsoft-mcp-for-beginners.html"
+    },
+    {
+      "repo": "MODSetter/SurfSense",
+      "name": "SurfSense",
+      "category": "AI/LLM",
+      "stars": 15276,
+      "language": "Python",
+      "security_band": "green",
+      "url": "https://protodex.io/servers/modsetter-surfsense.html"
+    },
+    {
+      "repo": "czlonkowski/n8n-mcp",
+      "name": "n8n-mcp",
+      "category": "AI/LLM",
+      "stars": 15091,
+      "language": "TypeScript",
+      "security_band": "green",
+      "url": "https://protodex.io/servers/czlonkowski-n8n-mcp.html"
+    },
+    {
+      "repo": "googleapis/mcp-toolbox",
+      "name": "mcp-toolbox",
+      "category": "Database",
+      "stars": 14650,
+      "language": "Go",
+      "security_band": "green",
+      "url": "https://protodex.io/servers/googleapis-mcp-toolbox.html"
+    },
+    {
+      "repo": "NVIDIA/SkillSpector",
+      "name": "SkillSpector",
+      "category": "AI/LLM",
+      "stars": 14168,
+      "language": "Python",
+      "security_band": "red",
+      "url": "https://protodex.io/servers/nvidia-skillspector.html"
+    },
+    {
+      "repo": "triggerdotdev/trigger.dev",
+      "name": "trigger.dev",
+      "category": "AI/LLM",
+      "stars": 14027,
+      "language": "TypeScript",
+      "security_band": "green",
+      "url": "https://protodex.io/servers/triggerdotdev-trigger.dev.html"
+    },
+    {
+      "repo": "GLips/Figma-Context-MCP",
+      "name": "Figma-Context-MCP",
+      "category": "AI/LLM",
+      "stars": 13673,
+      "language": "TypeScript",
+      "security_band": "green",
+      "url": "https://protodex.io/servers/glips-figma-context-mcp.html"
+    },
+    {
+      "repo": "googleapis/genai-toolbox",
+      "name": "genai-toolbox",
+      "category": "Database",
+      "stars": 13412,
+      "language": "Go",
+      "security_band": "red",
+      "url": "https://protodex.io/servers/googleapis-genai-toolbox.html"
+    },
+    {
+      "repo": "casdoor/casdoor",
+      "name": "casdoor",
+      "category": "Security",
+      "stars": 13388,
+      "language": "Go",
+      "security_band": "red",
+      "url": "https://protodex.io/servers/casdoor-casdoor.html"
+    },
+    {
+      "repo": "kubeshark/kubeshark",
+      "name": "kubeshark",
+      "category": "DevOps",
+      "stars": 11873,
+      "language": "Go",
+      "security_band": "red",
+      "url": "https://protodex.io/servers/kubeshark-kubeshark.html"
+    },
+    {
+      "repo": "modelcontextprotocol/typescript-sdk",
+      "name": "typescript-sdk",
+      "category": "Code/Dev Tools",
+      "stars": 11845,
+      "language": "TypeScript",
+      "security_band": "green",
+      "url": "https://protodex.io/servers/modelcontextprotocol-typescript-sdk.html"
+    },
+    {
+      "repo": "tadata-org/fastapi_mcp",
+      "name": "fastapi_mcp",
+      "category": "AI/LLM",
+      "stars": 11650,
+      "language": "Python",
+      "security_band": "green",
+      "url": "https://protodex.io/servers/tadata-org-fastapi_mcp.html"
+    },
+    {
+      "repo": "xpzouying/xiaohongshu-mcp",
+      "name": "xiaohongshu-mcp",
+      "category": "Other",
+      "stars": 11556,
+      "language": "Go",
+      "security_band": "red",
+      "url": "https://protodex.io/servers/xpzouying-xiaohongshu-mcp.html"
+    },
+    {
+      "repo": "BeehiveInnovations/pal-mcp-server",
+      "name": "pal-mcp-server",
+      "category": "AI/LLM",
+      "stars": 11248,
+      "language": "Python",
+      "security_band": "red",
+      "url": "https://protodex.io/servers/beehiveinnovations-pal-mcp-server.html"
+    },
+    {
+      "repo": "t8y2/dbx",
+      "name": "dbx",
+      "category": "Database",
+      "stars": 11207,
+      "language": "Rust",
+      "security_band": "green",
+      "url": "https://protodex.io/servers/t8y2-dbx.html"
+    },
+    {
+      "repo": "0xJacky/nginx-ui",
+      "name": "nginx-ui",
+      "category": "AI/LLM",
+      "stars": 10842,
+      "language": "Go",
+      "security_band": "red",
+      "url": "https://protodex.io/servers/0xjacky-nginx-ui.html"
+    },
+    {
+      "repo": "yusufkaraaslan/Skill_Seekers",
+      "name": "Skill_Seekers",
+      "category": "AI/LLM",
+      "stars": 10796,
+      "language": "Python",
+      "security_band": "red",
+      "url": "https://protodex.io/servers/yusufkaraaslan-skill_seekers.html"
+    },
+    {
+      "repo": "hangwin/mcp-chrome",
+      "name": "mcp-chrome",
+      "category": "AI/LLM",
+      "stars": 10758,
+      "language": "TypeScript",
+      "security_band": "green",
+      "url": "https://protodex.io/servers/hangwin-mcp-chrome.html"
+    },
+    {
+      "repo": "JoeanAmier/XHS-Downloader",
+      "name": "XHS-Downloader",
+      "category": "Database",
+      "stars": 10359,
+      "language": "Python",
+      "security_band": "red",
+      "url": "https://protodex.io/servers/joeanamier-xhs-downloader.html"
+    },
+    {
+      "repo": "OpenByteInc/QuantDinger",
+      "name": "QuantDinger",
+      "category": "AI/LLM",
+      "stars": 9786,
+      "language": "Python",
+      "security_band": "green",
+      "url": "https://protodex.io/servers/openbyteinc-quantdinger.html"
+    },
+    {
+      "repo": "mcp-use/mcp-use",
+      "name": "mcp-use",
+      "category": "AI/LLM",
+      "stars": 9435,
+      "language": "TypeScript",
+      "security_band": "red",
+      "url": "https://protodex.io/servers/mcp-use-mcp-use.html"
+    },
+    {
+      "repo": "modelcontextprotocol/inspector",
+      "name": "inspector",
+      "category": "Code/Dev Tools",
+      "stars": 9044,
+      "language": "TypeScript",
+      "security_band": "red",
+      "url": "https://protodex.io/servers/modelcontextprotocol-inspector.html"
+    },
+    {
+      "repo": "Agents365-ai/drawio-skill",
+      "name": "drawio-skill",
+      "category": "AI/LLM",
+      "stars": 8922,
+      "language": "Python",
+      "security_band": "red",
+      "url": "https://protodex.io/servers/agents365-ai-drawio-skill.html"
+    },
+    {
+      "repo": "open-metadata/OpenMetadata",
+      "name": "OpenMetadata",
+      "category": "Data/Analytics",
+      "stars": 8916,
+      "language": "TypeScript",
+      "security_band": "green",
+      "url": "https://protodex.io/servers/open-metadata-openmetadata.html"
+    },
+    {
+      "repo": "openstatusHQ/openstatus",
+      "name": "openstatus",
+      "category": "DevOps",
+      "stars": 8896,
+      "language": "TypeScript",
+      "security_band": "green",
+      "url": "https://protodex.io/servers/openstatushq-openstatus.html"
+    },
+    {
+      "repo": "xinnan-tech/xiaozhi-esp32-server",
+      "name": "xiaozhi-esp32-server",
+      "category": "Other",
+      "stars": 8872,
+      "language": "JavaScript",
+      "security_band": "red",
+      "url": "https://protodex.io/servers/xinnan-tech-xiaozhi-esp32-server.html"
+    },
+    {
+      "repo": "xberg-io/xberg",
+      "name": "xberg",
+      "category": "API Integration",
+      "stars": 8552,
+      "language": "Rust",
+      "security_band": "green",
+      "url": "https://protodex.io/servers/xberg-io-xberg.html"
+    },
+    {
+      "repo": "xberg-io/kreuzberg",
+      "name": "kreuzberg",
+      "category": "API Integration",
+      "stars": 8543,
+      "language": "Rust",
+      "security_band": "green",
+      "url": "https://protodex.io/servers/xberg-io-kreuzberg.html"
+    },
+    {
+      "repo": "awslabs/mcp",
+      "name": "mcp",
+      "category": "DevOps",
+      "stars": 8451,
+      "language": "Python",
+      "security_band": "red",
+      "url": "https://protodex.io/servers/awslabs-mcp.html"
+    },
+    {
+      "repo": "mark3labs/mcp-go",
+      "name": "mcp-go",
+      "category": "AI/LLM",
+      "stars": 8354,
+      "language": "Go",
+      "security_band": "red",
+      "url": "https://protodex.io/servers/mark3labs-mcp-go.html"
+    },
+    {
+      "repo": "lastmile-ai/mcp-agent",
+      "name": "mcp-agent",
+      "category": "AI/LLM",
+      "stars": 8100,
+      "language": "Python",
+      "security_band": "red",
+      "url": "https://protodex.io/servers/lastmile-ai-mcp-agent.html"
+    },
+    {
+      "repo": "webiny/webiny-js",
+      "name": "webiny-js",
+      "category": "Database",
+      "stars": 7963,
+      "language": "TypeScript",
+      "security_band": "green",
+      "url": "https://protodex.io/servers/webiny-webiny-js.html"
+    },
+    {
+      "repo": "LaurieWired/GhidraMCP",
+      "name": "GhidraMCP",
+      "category": "Other",
+      "stars": 7905,
+      "language": "Java",
+      "security_band": "green",
+      "url": "https://protodex.io/servers/lauriewired-ghidramcp.html"
+    },
+    {
+      "repo": "Upsonic/Upsonic",
+      "name": "Upsonic",
+      "category": "AI/LLM",
+      "stars": 7810,
+      "language": "Python",
+      "security_band": "green",
+      "url": "https://protodex.io/servers/upsonic-upsonic.html"
+    },
+    {
+      "repo": "idosal/git-mcp",
+      "name": "git-mcp",
+      "category": "AI/LLM",
+      "stars": 7760,
+      "language": "TypeScript",
+      "security_band": "green",
+      "url": "https://protodex.io/servers/idosal-git-mcp.html"
+    },
+    {
+      "repo": "firerpa/lamda",
+      "name": "lamda",
+      "category": "Security",
+      "stars": 7665,
+      "language": "Python",
+      "security_band": "green",
+      "url": "https://protodex.io/servers/firerpa-lamda.html"
+    },
+    {
+      "repo": "modelcontextprotocol/modelcontextprotocol",
+      "name": "modelcontextprotocol",
+      "category": "Memory/Knowledge",
+      "stars": 7489,
+      "language": "TypeScript",
+      "security_band": "green",
+      "url": "https://protodex.io/servers/modelcontextprotocol-modelcontextprotocol.html"
+    },
+    {
+      "repo": "0x4m4/hexstrike-ai",
+      "name": "hexstrike-ai",
+      "category": "AI/LLM",
+      "stars": 7434,
+      "language": "Python",
+      "security_band": "green",
+      "url": "https://protodex.io/servers/0x4m4-hexstrike-ai.html"
+    },
+    {
+      "repo": "AgentDeskAI/browser-tools-mcp",
+      "name": "browser-tools-mcp",
+      "category": "AI/LLM",
+      "stars": 7121,
+      "language": "JavaScript",
+      "security_band": "green",
+      "url": "https://protodex.io/servers/agentdeskai-browser-tools-mcp.html"
+    },
+    {
+      "repo": "CoplayDev/unity-mcp",
+      "name": "unity-mcp",
+      "category": "AI/LLM",
+      "stars": 7015,
+      "language": "C#",
+      "security_band": "green",
+      "url": "https://protodex.io/servers/coplaydev-unity-mcp.html"
+    },
+    {
+      "repo": "kreuzberg-dev/kreuzberg",
+      "name": "kreuzberg",
+      "category": "API Integration",
+      "stars": 6700,
+      "language": "Rust",
+      "security_band": "green",
+      "url": "https://protodex.io/servers/kreuzberg-dev-kreuzberg.html"
+    },
+    {
+      "repo": "Zipstack/unstract",
+      "name": "unstract",
+      "category": "AI/LLM",
+      "stars": 6623,
+      "language": "Python",
+      "security_band": "green",
+      "url": "https://protodex.io/servers/zipstack-unstract.html"
+    },
+    {
+      "repo": "xerrors/Yuxi",
+      "name": "Yuxi",
+      "category": "AI/LLM",
+      "stars": 6564,
+      "language": "Python",
+      "security_band": "green",
+      "url": "https://protodex.io/servers/xerrors-yuxi.html"
+    },
+    {
+      "repo": "modelcontextprotocol/registry",
+      "name": "registry",
+      "category": "Memory/Knowledge",
+      "stars": 6549,
+      "language": "Go",
+      "security_band": "green",
+      "url": "https://protodex.io/servers/modelcontextprotocol-registry.html"
+    },
+    {
+      "repo": "yzfly/Awesome-MCP-ZH",
+      "name": "Awesome-MCP-ZH",
+      "category": "File System",
+      "stars": 6506,
+      "language": "",
+      "security_band": "green",
+      "url": "https://protodex.io/servers/yzfly-awesome-mcp-zh.html"
+    },
+    {
+      "repo": "grab/cursor-talk-to-figma-mcp",
+      "name": "cursor-talk-to-figma-mcp",
+      "category": "AI/LLM",
+      "stars": 6478,
+      "language": "JavaScript",
+      "security_band": "green",
+      "url": "https://protodex.io/servers/grab-cursor-talk-to-figma-mcp.html"
+    },
+    {
+      "repo": "punkpeye/awesome-mcp-clients",
+      "name": "awesome-mcp-clients",
+      "category": "Code/Dev Tools",
+      "stars": 6349,
+      "language": "",
+      "security_band": "green",
+      "url": "https://protodex.io/servers/punkpeye-awesome-mcp-clients.html"
+    },
+    {
+      "repo": "mrexodia/ida-pro-mcp",
+      "name": "ida-pro-mcp",
+      "category": "AI/LLM",
+      "stars": 6348,
+      "language": "Python",
+      "security_band": "red",
+      "url": "https://protodex.io/servers/mrexodia-ida-pro-mcp.html"
+    },
+    {
+      "repo": "Gentleman-Programming/gentle-ai",
+      "name": "gentle-ai",
+      "category": "AI/LLM",
+      "stars": 6284,
+      "language": "Go",
+      "security_band": "red",
+      "url": "https://protodex.io/servers/gentleman-programming-gentle-ai.html"
+    },
+    {
+      "repo": "open-multi-agent/open-multi-agent",
+      "name": "open-multi-agent",
+      "category": "AI/LLM",
+      "stars": 6084,
+      "language": "TypeScript",
+      "security_band": "red",
+      "url": "https://protodex.io/servers/open-multi-agent-open-multi-agent.html"
+    },
+    {
+      "repo": "BrowserMCP/mcp",
+      "name": "mcp",
+      "category": "AI/LLM",
+      "stars": 6051,
+      "language": "TypeScript",
+      "security_band": "green",
+      "url": "https://protodex.io/servers/browsermcp-mcp.html"
+    },
+    {
+      "repo": "JackChen-me/open-multi-agent",
+      "name": "open-multi-agent",
+      "category": "AI/LLM",
+      "stars": 5973,
+      "language": "TypeScript",
+      "security_band": "red",
+      "url": "https://protodex.io/servers/jackchen-me-open-multi-agent.html"
+    },
+    {
+      "repo": "firecrawl/firecrawl-mcp-server",
+      "name": "firecrawl-mcp-server",
+      "category": "AI/LLM",
+      "stars": 5764,
+      "language": "JavaScript",
+      "security_band": "red",
+      "url": "https://protodex.io/servers/firecrawl-firecrawl-mcp-server.html"
+    },
+    {
+      "repo": "wonderwhy-er/DesktopCommanderMCP",
+      "name": "DesktopCommanderMCP",
+      "category": "Code/Dev Tools",
+      "stars": 5686,
+      "language": "TypeScript",
+      "security_band": "red",
+      "url": "https://protodex.io/servers/wonderwhy-er-desktopcommandermcp.html"
+    },
+    {
+      "repo": "Klavis-AI/klavis",
+      "name": "klavis",
+      "category": "AI/LLM",
+      "stars": 5661,
+      "language": "Python",
+      "security_band": "green",
+      "url": "https://protodex.io/servers/klavis-ai-klavis.html"
+    },
+    {
+      "repo": "kucherenko/jscpd",
+      "name": "jscpd",
+      "category": "AI/LLM",
+      "stars": 5635,
+      "language": "TypeScript",
+      "security_band": "red",
+      "url": "https://protodex.io/servers/kucherenko-jscpd.html"
+    },
+    {
+      "repo": "jacob-bd/gemini-notebook-mcp-cli",
+      "name": "gemini-notebook-mcp-cli",
+      "category": "Code/Dev Tools",
+      "stars": 5632,
+      "language": "Python",
+      "security_band": "red",
+      "url": "https://protodex.io/servers/jacob-bd-gemini-notebook-mcp-cli.html"
+    },
+    {
+      "repo": "zilliztech/claude-context",
+      "name": "claude-context",
+      "category": "AI/LLM",
+      "stars": 5631,
+      "language": "TypeScript",
+      "security_band": "red",
+      "url": "https://protodex.io/servers/zilliztech-claude-context.html"
+    },
+    {
+      "repo": "OpenBMB/UltraRAG",
+      "name": "UltraRAG",
+      "category": "AI/LLM",
+      "stars": 5465,
+      "language": "Python",
+      "security_band": "red",
+      "url": "https://protodex.io/servers/openbmb-ultrarag.html"
+    },
+    {
+      "repo": "lharries/whatsapp-mcp",
+      "name": "whatsapp-mcp",
+      "category": "Communication",
+      "stars": 5407,
+      "language": "Go",
+      "security_band": "yellow",
+      "url": "https://protodex.io/servers/lharries-whatsapp-mcp.html"
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+repo,name,category,stars,language,security_band,url
+n8n-io/n8n,n8n,API Integration,210079,TypeScript,green,https://protodex.io/servers/n8n-io-n8n.html
+google-gemini/gemini-cli,gemini-cli,AI/LLM,97650,TypeScript,green,https://protodex.io/servers/google-gemini-gemini-cli.html
+punkpeye/awesome-mcp-servers,awesome-mcp-servers,Browser/Web,83047,,green,https://protodex.io/servers/punkpeye-awesome-mcp-servers.html
+modelcontextprotocol/servers,servers,Memory/Knowledge,81044,TypeScript,red,https://protodex.io/servers/modelcontextprotocol-servers.html
+koala73/worldmonitor,worldmonitor,Browser/Web,61393,TypeScript,green,https://protodex.io/servers/koala73-worldmonitor.html
+zylon-ai/private-gpt,private-gpt,AI/LLM,57316,Python,red,https://protodex.io/servers/zylon-ai-private-gpt.html
+upstash/context7,context7,AI/LLM,48981,TypeScript,red,https://protodex.io/servers/upstash-context7.html
+sansan0/TrendRadar,TrendRadar,Communication,48893,Python,red,https://protodex.io/servers/sansan0-trendradar.html
+headroomlabs-ai/headroom,headroom,AI/LLM,47039,Python,green,https://protodex.io/servers/headroomlabs-ai-headroom.html
+HKUDS/nanobot,nanobot,AI/LLM,46304,Python,green,https://protodex.io/servers/hkuds-nanobot.html
+BerriAI/litellm,litellm,AI/LLM,43693,Python,green,https://protodex.io/servers/berriai-litellm.html
+mudler/LocalAI,LocalAI,AI/LLM,43572,Go,green,https://protodex.io/servers/mudler-localai.html
+sickn33/agentic-awesome-skills,agentic-awesome-skills,AI/LLM,43542,Python,green,https://protodex.io/servers/sickn33-agentic-awesome-skills.html
+reactive-resume/reactive-resume,reactive-resume,AI/LLM,42535,TypeScript,green,https://protodex.io/servers/reactive-resume-reactive-resume.html
+reactive-resume/app,app,AI/LLM,42492,TypeScript,green,https://protodex.io/servers/reactive-resume-app.html
+amruthpillai/reactive-resume,reactive-resume,Browser/Web,41006,TypeScript,green,https://protodex.io/servers/amruthpillai-reactive-resume.html
+danny-avila/LibreChat,LibreChat,AI/LLM,34620,TypeScript,green,https://protodex.io/servers/danny-avila-librechat.html
+PDFMathTranslate/PDFMathTranslate,PDFMathTranslate,AI/LLM,32239,Python,red,https://protodex.io/servers/pdfmathtranslate-pdfmathtranslate.html
+feder-cr/AIHawk,AIHawk,AI/LLM,30309,Python,red,https://protodex.io/servers/feder-cr-aihawk.html
+D4Vinci/Scrapling,Scrapling,Browser/Web,29422,Python,red,https://protodex.io/servers/d4vinci-scrapling.html
+ChromeDevTools/chrome-devtools-mcp,chrome-devtools-mcp,Browser/Web,28899,TypeScript,red,https://protodex.io/servers/chromedevtools-chrome-devtools-mcp.html
+microsoft/playwright-mcp,playwright-mcp,Browser/Web,28861,TypeScript,green,https://protodex.io/servers/microsoft-playwright-mcp.html
+bytedance/UI-TARS-desktop,UI-TARS-desktop,AI/LLM,28820,TypeScript,green,https://protodex.io/servers/bytedance-ui-tars-desktop.html
+github/github-mcp-server,github-mcp-server,AI/LLM,27878,Go,red,https://protodex.io/servers/github-github-mcp-server.html
+assafelovic/gpt-researcher,gpt-researcher,AI/LLM,25718,Python,red,https://protodex.io/servers/assafelovic-gpt-researcher.html
+MCPBlender/blender-mcp,blender-mcp,AI/LLM,25635,Python,yellow,https://protodex.io/servers/mcpblender-blender-mcp.html
+78/xiaozhi-esp32,xiaozhi-esp32,Communication,24725,C++,green,https://protodex.io/servers/78-xiaozhi-esp32.html
+PrefectHQ/fastmcp,fastmcp,AI/LLM,23664,Python,green,https://protodex.io/servers/prefecthq-fastmcp.html
+ahujasid/blender-mcp,blender-mcp,AI/LLM,22922,Python,yellow,https://protodex.io/servers/ahujasid-blender-mcp.html
+pascalorg/editor,editor,Browser/Web,22905,TypeScript,green,https://protodex.io/servers/pascalorg-editor.html
+modelcontextprotocol/python-sdk,python-sdk,Code/Dev Tools,22124,Python,red,https://protodex.io/servers/modelcontextprotocol-python-sdk.html
+oraios/serena,serena,AI/LLM,21489,Python,red,https://protodex.io/servers/oraios-serena.html
+activepieces/activepieces,activepieces,AI/LLM,21206,TypeScript,green,https://protodex.io/servers/activepieces-activepieces.html
+ruvnet/ruflo,ruflo,AI/LLM,20955,TypeScript,green,https://protodex.io/servers/ruvnet-ruflo.html
+1Panel-dev/MaxKB,MaxKB,AI/LLM,20333,Python,red,https://protodex.io/servers/1panel-dev-maxkb.html
+Evil0ctal/Douyin_TikTok_Download_API,Douyin_TikTok_Download_API,Database,20074,Python,green,https://protodex.io/servers/evil0ctal-douyin_tiktok_download_api.html
+tirth8205/code-review-graph,code-review-graph,AI/LLM,17386,Python,green,https://protodex.io/servers/tirth8205-code-review-graph.html
+nukeop/nuclear,nuclear,Other,17284,TypeScript,green,https://protodex.io/servers/nukeop-nuclear.html
+modelscope/FunASR,FunASR,AI/LLM,16247,Python,green,https://protodex.io/servers/modelscope-funasr.html
+budtmo/docker-android,docker-android,DevOps,15800,Python,red,https://protodex.io/servers/budtmo-docker-android.html
+microsoft/mcp-for-beginners,mcp-for-beginners,AI/LLM,15382,Jupyter Notebook,green,https://protodex.io/servers/microsoft-mcp-for-beginners.html
+MODSetter/SurfSense,SurfSense,AI/LLM,15276,Python,green,https://protodex.io/servers/modsetter-surfsense.html
+czlonkowski/n8n-mcp,n8n-mcp,AI/LLM,15091,TypeScript,green,https://protodex.io/servers/czlonkowski-n8n-mcp.html
+googleapis/mcp-toolbox,mcp-toolbox,Database,14650,Go,green,https://protodex.io/servers/googleapis-mcp-toolbox.html
+NVIDIA/SkillSpector,SkillSpector,AI/LLM,14168,Python,red,https://protodex.io/servers/nvidia-skillspector.html
+triggerdotdev/trigger.dev,trigger.dev,AI/LLM,14027,TypeScript,green,https://protodex.io/servers/triggerdotdev-trigger.dev.html
+GLips/Figma-Context-MCP,Figma-Context-MCP,AI/LLM,13673,TypeScript,green,https://protodex.io/servers/glips-figma-context-mcp.html
+googleapis/genai-toolbox,genai-toolbox,Database,13412,Go,red,https://protodex.io/servers/googleapis-genai-toolbox.html
+casdoor/casdoor,casdoor,Security,13388,Go,red,https://protodex.io/servers/casdoor-casdoor.html
+kubeshark/kubeshark,kubeshark,DevOps,11873,Go,red,https://protodex.io/servers/kubeshark-kubeshark.html
+modelcontextprotocol/typescript-sdk,typescript-sdk,Code/Dev Tools,11845,TypeScript,green,https://protodex.io/servers/modelcontextprotocol-typescript-sdk.html
+tadata-org/fastapi_mcp,fastapi_mcp,AI/LLM,11650,Python,green,https://protodex.io/servers/tadata-org-fastapi_mcp.html
+xpzouying/xiaohongshu-mcp,xiaohongshu-mcp,Other,11556,Go,red,https://protodex.io/servers/xpzouying-xiaohongshu-mcp.html
+BeehiveInnovations/pal-mcp-server,pal-mcp-server,AI/LLM,11248,Python,red,https://protodex.io/servers/beehiveinnovations-pal-mcp-server.html
+t8y2/dbx,dbx,Database,11207,Rust,green,https://protodex.io/servers/t8y2-dbx.html
+0xJacky/nginx-ui,nginx-ui,AI/LLM,10842,Go,red,https://protodex.io/servers/0xjacky-nginx-ui.html
+yusufkaraaslan/Skill_Seekers,Skill_Seekers,AI/LLM,10796,Python,red,https://protodex.io/servers/yusufkaraaslan-skill_seekers.html
+hangwin/mcp-chrome,mcp-chrome,AI/LLM,10758,TypeScript,green,https://protodex.io/servers/hangwin-mcp-chrome.html
+JoeanAmier/XHS-Downloader,XHS-Downloader,Database,10359,Python,red,https://protodex.io/servers/joeanamier-xhs-downloader.html
+OpenByteInc/QuantDinger,QuantDinger,AI/LLM,9786,Python,green,https://protodex.io/servers/openbyteinc-quantdinger.html
+mcp-use/mcp-use,mcp-use,AI/LLM,9435,TypeScript,red,https://protodex.io/servers/mcp-use-mcp-use.html
+modelcontextprotocol/inspector,inspector,Code/Dev Tools,9044,TypeScript,red,https://protodex.io/servers/modelcontextprotocol-inspector.html
+Agents365-ai/drawio-skill,drawio-skill,AI/LLM,8922,Python,red,https://protodex.io/servers/agents365-ai-drawio-skill.html
+open-metadata/OpenMetadata,OpenMetadata,Data/Analytics,8916,TypeScript,green,https://protodex.io/servers/open-metadata-openmetadata.html
+openstatusHQ/openstatus,openstatus,DevOps,8896,TypeScript,green,https://protodex.io/servers/openstatushq-openstatus.html
+xinnan-tech/xiaozhi-esp32-server,xiaozhi-esp32-server,Other,8872,JavaScript,red,https://protodex.io/servers/xinnan-tech-xiaozhi-esp32-server.html
+xberg-io/xberg,xberg,API Integration,8552,Rust,green,https://protodex.io/servers/xberg-io-xberg.html
+xberg-io/kreuzberg,kreuzberg,API Integration,8543,Rust,green,https://protodex.io/servers/xberg-io-kreuzberg.html
+awslabs/mcp,mcp,DevOps,8451,Python,red,https://protodex.io/servers/awslabs-mcp.html
+mark3labs/mcp-go,mcp-go,AI/LLM,8354,Go,red,https://protodex.io/servers/mark3labs-mcp-go.html
+lastmile-ai/mcp-agent,mcp-agent,AI/LLM,8100,Python,red,https://protodex.io/servers/lastmile-ai-mcp-agent.html
+webiny/webiny-js,webiny-js,Database,7963,TypeScript,green,https://protodex.io/servers/webiny-webiny-js.html
+LaurieWired/GhidraMCP,GhidraMCP,Other,7905,Java,green,https://protodex.io/servers/lauriewired-ghidramcp.html
+Upsonic/Upsonic,Upsonic,AI/LLM,7810,Python,green,https://protodex.io/servers/upsonic-upsonic.html
+idosal/git-mcp,git-mcp,AI/LLM,7760,TypeScript,green,https://protodex.io/servers/idosal-git-mcp.html
+firerpa/lamda,lamda,Security,7665,Python,green,https://protodex.io/servers/firerpa-lamda.html
+modelcontextprotocol/modelcontextprotocol,modelcontextprotocol,Memory/Knowledge,7489,TypeScript,green,https://protodex.io/servers/modelcontextprotocol-modelcontextprotocol.html
+0x4m4/hexstrike-ai,hexstrike-ai,AI/LLM,7434,Python,green,https://protodex.io/servers/0x4m4-hexstrike-ai.html
+AgentDeskAI/browser-tools-mcp,browser-tools-mcp,AI/LLM,7121,JavaScript,green,https://protodex.io/servers/agentdeskai-browser-tools-mcp.html
+CoplayDev/unity-mcp,unity-mcp,AI/LLM,7015,C#,green,https://protodex.io/servers/coplaydev-unity-mcp.html
+kreuzberg-dev/kreuzberg,kreuzberg,API Integration,6700,Rust,green,https://protodex.io/servers/kreuzberg-dev-kreuzberg.html
+Zipstack/unstract,unstract,AI/LLM,6623,Python,green,https://protodex.io/servers/zipstack-unstract.html
+xerrors/Yuxi,Yuxi,AI/LLM,6564,Python,green,https://protodex.io/servers/xerrors-yuxi.html
+modelcontextprotocol/registry,registry,Memory/Knowledge,6549,Go,green,https://protodex.io/servers/modelcontextprotocol-registry.html
+yzfly/Awesome-MCP-ZH,Awesome-MCP-ZH,File System,6506,,green,https://protodex.io/servers/yzfly-awesome-mcp-zh.html
+grab/cursor-talk-to-figma-mcp,cursor-talk-to-figma-mcp,AI/LLM,6478,JavaScript,green,https://protodex.io/servers/grab-cursor-talk-to-figma-mcp.html
+punkpeye/awesome-mcp-clients,awesome-mcp-clients,Code/Dev Tools,6349,,green,https://protodex.io/servers/punkpeye-awesome-mcp-clients.html
+mrexodia/ida-pro-mcp,ida-pro-mcp,AI/LLM,6348,Python,red,https://protodex.io/servers/mrexodia-ida-pro-mcp.html
+Gentleman-Programming/gentle-ai,gentle-ai,AI/LLM,6284,Go,red,https://protodex.io/servers/gentleman-programming-gentle-ai.html
+open-multi-agent/open-multi-agent,open-multi-agent,AI/LLM,6084,TypeScript,red,https://protodex.io/servers/open-multi-agent-open-multi-agent.html
+BrowserMCP/mcp,mcp,AI/LLM,6051,TypeScript,green,https://protodex.io/servers/browsermcp-mcp.html
+JackChen-me/open-multi-agent,open-multi-agent,AI/LLM,5973,TypeScript,red,https://protodex.io/servers/jackchen-me-open-multi-agent.html
+firecrawl/firecrawl-mcp-server,firecrawl-mcp-server,AI/LLM,5764,JavaScript,red,https://protodex.io/servers/firecrawl-firecrawl-mcp-server.html
+wonderwhy-er/DesktopCommanderMCP,DesktopCommanderMCP,Code/Dev Tools,5686,TypeScript,red,https://protodex.io/servers/wonderwhy-er-desktopcommandermcp.html
+Klavis-AI/klavis,klavis,AI/LLM,5661,Python,green,https://protodex.io/servers/klavis-ai-klavis.html
+kucherenko/jscpd,jscpd,AI/LLM,5635,TypeScript,red,https://protodex.io/servers/kucherenko-jscpd.html
+jacob-bd/gemini-notebook-mcp-cli,gemini-notebook-mcp-cli,Code/Dev Tools,5632,Python,red,https://protodex.io/servers/jacob-bd-gemini-notebook-mcp-cli.html
+zilliztech/claude-context,claude-context,AI/LLM,5631,TypeScript,red,https://protodex.io/servers/zilliztech-claude-context.html
+OpenBMB/UltraRAG,UltraRAG,AI/LLM,5465,Python,red,https://protodex.io/servers/openbmb-ultrarag.html
+lharries/whatsapp-mcp,whatsapp-mcp,Communication,5407,Go,yellow,https://protodex.io/servers/lharries-whatsapp-mcp.html

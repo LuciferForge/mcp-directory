@@ -5,6 +5,11 @@
   "llms_txt": "https://protodex.io/llms.txt",
   "capabilities": {
     "server_search": "https://protodex.io/search-index.json",
+    "storefront": "https://protodex.io/store.html",
+    "products_catalog": "https://protodex.io/v1/products.json",
+    "tool_router": "https://protodex.io/v1/router/recommend.json",
+    "enterprise_registry": "https://protodex.io/v1/registry/enterprise-verified.json",
+    "dataset_sample": "https://protodex.io/v1/datasets/mcp-top100.json",
     "security_attestation_openapi": "https://protodex.io/v1/openapi.json",
     "security_attestation_index": "https://protodex.io/v1/attest/index.json",
     "categories": "https://protodex.io/categories.html",

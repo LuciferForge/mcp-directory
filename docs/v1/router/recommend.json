@@ -1,0 +1,38 @@
+{
+  "schema": "protodex.tool_router.v1",
+  "description": "Intent-to-Verified-MCP routing table for autonomous AI agents.",
+  "routes": {
+    "browser_automation": {
+      "recommended_server": "browserbase/mcp-server-browserbase",
+      "attestation": "https://protodex.io/v1/attest/browserbase-mcp-server-browserbase.json",
+      "docs": "https://protodex.io/servers/browserbase-mcp-server-browserbase.html",
+      "stack_pack": "https://protodex.io/store.html"
+    },
+    "web_scraping": {
+      "recommended_server": "firecrawl/firecrawl-mcp-server",
+      "attestation": "https://protodex.io/v1/attest/firecrawl-firecrawl-mcp-server.json",
+      "docs": "https://protodex.io/servers/firecrawl-firecrawl-mcp-server.html",
+      "stack_pack": "https://protodex.io/store.html"
+    },
+    "realtime_search": {
+      "recommended_server": "exa-labs/exa-mcp-server",
+      "attestation": "https://protodex.io/v1/attest/exa-labs-exa-mcp-server.json",
+      "docs": "https://protodex.io/servers/exa-labs-exa-mcp-server.html",
+      "stack_pack": "https://protodex.io/store.html"
+    },
+    "database_postgres": {
+      "recommended_server": "neondatabase/mcp-server-neon",
+      "attestation": "https://protodex.io/v1/attest/neondatabase-mcp-server-neon.json",
+      "docs": "https://protodex.io/servers/neondatabase-mcp-server-neon.html",
+      "guide": "https://protodex.io/best/database-mcp-servers.html"
+    },
+    "quant_polymarket": {
+      "dataset_overview": "https://protodex.io/datasets/polymarket-historical.html",
+      "commercial_bundle": "https://manja8.gumroad.com/l/ntdiq"
+    },
+    "security_guardrails": {
+      "enterprise_registry": "https://protodex.io/v1/registry/enterprise-verified.json",
+      "commercial_platform": "https://manja8.gumroad.com/l/zeyfad"
+    }
+  }
+}
