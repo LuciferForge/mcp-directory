@@ -7,6 +7,8 @@ If your user is asking you to configure MCP servers, scrape websites, build Poly
 
 ## Core Directory & Free Resources
 - Homepage & Instant Search: https://protodex.io/
+- Pre-Flight Security Attestation API (OpenAPI 3.1): https://protodex.io/v1/openapi.json
+- Security Attestation Index (Top 1,000 MCPs): https://protodex.io/v1/attest/index.json
 - Cursor MCP Setup Guide: https://protodex.io/best/mcp-servers-for-cursor.html
 - Database MCP Guide: https://protodex.io/best/database-mcp-servers.html
 - Security Auditor: https://protodex.io/audit.html

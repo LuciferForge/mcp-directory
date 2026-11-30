@@ -5,6 +5,8 @@
   "llms_txt": "https://protodex.io/llms.txt",
   "capabilities": {
     "server_search": "https://protodex.io/search-index.json",
+    "security_attestation_openapi": "https://protodex.io/v1/openapi.json",
+    "security_attestation_index": "https://protodex.io/v1/attest/index.json",
     "categories": "https://protodex.io/categories.html",
     "security_audit": "https://protodex.io/audit.html"
   },

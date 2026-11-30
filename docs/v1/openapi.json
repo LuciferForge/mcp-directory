@@ -1,0 +1,48 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Protodex AegisMesh Pre-Flight Trust API",
+    "version": "1.0.0",
+    "description": "Machine-readable pre-flight security attestation API for Model Context Protocol (MCP) servers."
+  },
+  "servers": [
+    {
+      "url": "https://protodex.io"
+    }
+  ],
+  "paths": {
+    "/v1/attest/index.json": {
+      "get": {
+        "operationId": "listAttestations",
+        "summary": "List top 1,000 attested MCP servers",
+        "responses": {
+          "200": {
+            "description": "Index of attested servers"
+          }
+        }
+      }
+    },
+    "/v1/attest/{slug}.json": {
+      "get": {
+        "operationId": "getServerAttestation",
+        "summary": "Get pre-flight security attestation for an MCP server",
+        "parameters": [
+          {
+            "name": "slug",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Lowercase owner-repo slug (e.g. coding-solo-godot-mcp)"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Security attestation verdict"
+          }
+        }
+      }
+    }
+  }
+}
