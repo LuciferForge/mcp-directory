@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MCP Server Weekly #27: Featuring fastapi_mcp &amp; pal-mcp-server (Nov 30, 2026) — Protodex Blog</title>
+    <meta name="description" content="Protodex MCP Server Weekly #27 (Nov 30, 2026): 20 fresh Model Context Protocol servers across 16 categories, featuring fastapi_mcp &amp; pal-mcp-server and weekly spotlight on Communication.">
+    <meta property="og:title" content="MCP Server Weekly #27: Featuring fastapi_mcp &amp; pal-mcp-server (Nov 30, 2026)">
+    <meta property="og:description" content="Protodex MCP Server Weekly #27 (Nov 30, 2026): 20 fresh Model Context Protocol servers across 16 categories, featuring fastapi_mcp &amp; pal-mcp-server and weekly spotlight on Communication.">
+    <meta property="og:url" content="https://protodex.io/blog/weekly-2026-11-30.html">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Protodex">
+    <meta property="og:image" content="https://protodex.io/og/protodex.png">
+    <link rel="canonical" href="https://protodex.io/blog/weekly-2026-11-30.html">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>&#9889;</text></svg>">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+:root {
+    --bg: #06060a;
+    --bg-card: #0f0f14;
+    --bg-card-hover: #16161d;
+    --border: #1e1e2a;
+    --border-hover: #2d2d3f;
+    --text: #f0f0f5;
+    --text-muted: #8888a0;
+    --text-dim: #55556a;
+    --accent: #2DD9E0;
+    --accent-glow: rgba(45, 217, 224, 0.15);
+    --accent2: #7B61FF;
+    --yellow: #FFD93D;
+    --blue: #5B8DEF;
+    --font: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    --mono: 'JetBrains Mono', monospace;
+    --radius: 10px;
+    --radius-lg: 16px;
+}
+* { margin:0; padding:0; box-sizing:border-box; }
+html { scroll-behavior:smooth; }
+body { font-family:var(--font); background:var(--bg); color:var(--text); line-height:1.6; -webkit-font-smoothing:antialiased; }
+a { color:var(--accent); text-decoration:none; }
+a:hover { opacity:0.88; }
+
+.nav { padding:14px 24px; border-bottom:1px solid var(--border); display:flex; align-items:center; gap:20px; position:sticky; top:0; background:rgba(6,6,10,0.92); backdrop-filter:blur(12px); z-index:100; }
+.nav-logo { font-weight:800; font-size:1.05rem; color:var(--text); letter-spacing:-0.5px; }
+.nav a { color:var(--text-dim); font-size:0.85rem; transition:color 0.15s; }
+.nav a:hover { color:var(--text); }
+
+.post-hero { position:relative; padding:64px 24px 40px; text-align:center; overflow:hidden; }
+.post-hero::before { content:''; position:absolute; top:0; left:50%; transform:translateX(-50%); width:600px; height:500px; background:radial-gradient(circle, rgba(45,217,224,0.08) 0%, transparent 70%); pointer-events:none; }
+.post-badge { display:inline-flex; align-items:center; gap:8px; background:var(--accent-glow); border:1px solid rgba(45,217,224,0.3); border-radius:20px; padding:6px 16px; font-size:0.75rem; font-weight:700; color:var(--accent); text-transform:uppercase; letter-spacing:0.8px; margin-bottom:20px; }
+.post-badge .pulse { width:7px; height:7px; border-radius:50%; background:var(--accent); box-shadow:0 0 8px var(--accent); }
+.post-title { font-size:2.2rem; font-weight:800; letter-spacing:-1.2px; line-height:1.2; max-width:800px; margin:0 auto 16px; }
+.post-title .gradient { background:linear-gradient(135deg, #2DD9E0 0%, #7B61FF 50%, #FFD93D 100%); -webkit-background-clip:text; -webkit-text-fill-color:transparent; background-clip:text; }
+.post-subtitle { color:var(--text-muted); font-size:1rem; max-width:640px; margin:0 auto; line-height:1.6; }
+
+.stats-bar { display:flex; justify-content:center; gap:36px; padding:18px 24px; border-top:1px solid var(--border); border-bottom:1px solid var(--border); flex-wrap:wrap; }
+.stat { text-align:center; }
+.stat-value { font-family:var(--mono); font-size:1.35rem; font-weight:700; color:var(--accent); }
+.stat-label { font-size:0.72rem; color:var(--text-dim); text-transform:uppercase; letter-spacing:0.8px; margin-top:2px; }
+
+.post-body { max-width:820px; margin:0 auto; padding:48px 24px; }
+.post-body h2 { font-size:1.3rem; font-weight:700; letter-spacing:-0.3px; margin:44px 0 16px; padding-bottom:10px; border-bottom:1px solid var(--border); display:flex; align-items:center; justify-content:space-between; }
+.post-body h2:first-child { margin-top:0; }
+.post-body p { color:var(--text-muted); margin-bottom:18px; font-size:0.95rem; }
+
+.srv-grid { display:grid; grid-template-columns:1fr; gap:10px; margin:20px 0 36px; }
+.srv { display:flex; align-items:center; gap:14px; padding:14px 18px; background:var(--bg-card); border:1px solid var(--border); border-radius:var(--radius); transition:all 0.15s ease; color:inherit; }
+.srv:hover { border-color:var(--accent); transform:translateX(3px); background:var(--bg-card-hover); }
+.srv-rank { font-family:var(--mono); font-size:0.85rem; color:var(--text-dim); min-width:28px; font-weight:600; }
+.srv-info { flex:1; min-width:0; }
+.srv-name { font-weight:600; font-size:0.92rem; color:var(--text); white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.srv-desc { color:var(--text-muted); font-size:0.8rem; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; margin-top:3px; }
+.srv-meta { display:flex; gap:10px; align-items:center; flex-shrink:0; }
+.srv-stars { font-family:var(--mono); font-size:0.82rem; color:var(--yellow); font-weight:600; }
+.srv-cat { font-size:0.72rem; padding:3px 8px; border-radius:12px; background:rgba(123,97,255,0.14); color:var(--accent2); font-weight:500; white-space:nowrap; }
+.srv-lang { font-size:0.72rem; color:var(--text-dim); }
+
+.cat-pills { display:flex; flex-wrap:wrap; gap:8px; margin:16px 0 32px; }
+.cat-pill { display:flex; align-items:center; gap:6px; padding:6px 14px; background:var(--bg-card); border:1px solid var(--border); border-radius:20px; font-size:0.8rem; color:var(--text-muted); transition:border-color 0.15s; }
+.cat-pill:hover { border-color:var(--accent); color:var(--text); }
+.cat-pill strong { color:var(--text); font-family:var(--mono); }
+
+.cta-stack { display:grid; grid-template-columns:repeat(auto-fit, minmax(240px, 1fr)); gap:16px; margin:24px 0 40px; }
+.cta-card { padding:20px; background:linear-gradient(135deg, rgba(123,97,255,0.08), rgba(45,217,224,0.06)); border:1px solid rgba(45,217,224,0.25); border-radius:var(--radius-lg); }
+.cta-card h3 { font-size:0.95rem; margin-bottom:8px; color:var(--text); font-weight:700; }
+.cta-card p { color:var(--text-muted); font-size:0.82rem; margin-bottom:14px; line-height:1.5; }
+.cta-btn { display:inline-block; background:var(--accent); color:#000; padding:8px 18px; border-radius:20px; font-size:0.78rem; font-weight:700; transition:opacity 0.15s; }
+.cta-btn:hover { opacity:0.88; }
+
+.post-footer { border-top:1px solid var(--border); padding:32px 24px; text-align:center; color:var(--text-dim); font-size:0.82rem; }
+.post-footer a { color:var(--accent); }
+
+@media (max-width:640px) {
+    .post-title { font-size:1.6rem; }
+    .stats-bar { gap:16px; }
+    .srv { flex-direction:column; align-items:flex-start; gap:8px; }
+    .srv-meta { width:100%; justify-content:space-between; }
+}
+    </style>
+    <script async defer src="https://scripts.simpleanalyticscdn.com/latest.js"></script>
+</head>
+<body>
+    <nav class="nav">
+        <a href="/" class="nav-logo">&#9889; Protodex</a>
+        <a href="/blog/">Blog</a>
+        <a href="/categories.html">Categories</a>
+        <a href="/submit.html">Submit Server</a>
+        <a href="https://github.com/LuciferForge/mcp-directory" target="_blank">GitHub</a>
+    </nav>
+
+    <div class="post-hero">
+        <span class="post-badge"><span class="pulse"></span> Weekly Roundup &#183; Issue #27 &#183; Nov 30, 2026</span>
+        <h1 class="post-title"><span class="gradient">20 Fresh</span> MCP Servers Discovered</h1>
+        <p class="post-subtitle">Our automated discovery engine indexed 20 new Model Context Protocol servers this week, featuring fastapi_mcp & pal-mcp-server. The Protodex registry now spans 31,453 verified servers.</p>
+    </div>
+
+    <div class="stats-bar">
+        <div class="stat"><div class="stat-value">31,453</div><div class="stat-label">Total Registry</div></div>
+        <div class="stat"><div class="stat-value">+20</div><div class="stat-label">New This Week</div></div>
+        <div class="stat"><div class="stat-value">16</div><div class="stat-label">Categories</div></div>
+        <div class="stat"><div class="stat-value">11,650</div><div class="stat-label">Top Highlight Stars</div></div>
+    </div>
+
+    <div class="post-body">
+        <h2>Fresh Servers This Week <span style="font-size:0.8rem;color:var(--text-dim);font-weight:400;">Guaranteed unfeatured</span></h2>
+        <p>Curated from the newest additions to the Protodex registry across multiple developer tooling disciplines.</p>
+        <div class="srv-grid"><a href="/servers/tadata-org-fastapi-mcp.html" class="srv">
+  <span class="srv-rank">#01</span>
+  <div class="srv-info">
+    <div class="srv-name">tadata-org/fastapi_mcp</div>
+    <div class="srv-desc">Expose your FastAPI endpoints as Model Context Protocol (MCP) tools, with Auth!</div>
+  </div>
+  <div class="srv-meta">
+    <span class="srv-stars">&#9733; 11,650</span>
+    <span class="srv-cat">AI/LLM</span>
+    <span class="srv-lang">Python</span>
+  </div>
+</a>
+<a href="/servers/beehiveinnovations-pal-mcp-server.html" class="srv">
+  <span class="srv-rank">#02</span>
+  <div class="srv-info">
+    <div class="srv-name">BeehiveInnovations/pal-mcp-server</div>
+    <div class="srv-desc">The power of Claude Code / GeminiCLI / CodexCLI + [Gemini / OpenAI / OpenRouter / Azure / Grok / Ollama / Cust...</div>
+  </div>
+  <div class="srv-meta">
+    <span class="srv-stars">&#9733; 11,248</span>
+    <span class="srv-cat">AI/LLM</span>
+    <span class="srv-lang">Python</span>
+  </div>
+</a>
+<a href="/servers/0xjacky-nginx-ui.html" class="srv">
+  <span class="srv-rank">#03</span>
+  <div class="srv-info">
+    <div class="srv-name">0xJacky/nginx-ui</div>
+    <div class="srv-desc">Yet another WebUI for Nginx</div>
+  </div>
+  <div class="srv-meta">
+    <span class="srv-stars">&#9733; 10,842</span>
+    <span class="srv-cat">AI/LLM</span>
+    <span class="srv-lang">Go</span>
+  </div>
+</a>
+<a href="/servers/yusufkaraaslan-skill-seekers.html" class="srv">
+  <span class="srv-rank">#04</span>
+  <div class="srv-info">
+    <div class="srv-name">yusufkaraaslan/Skill_Seekers</div>
+    <div class="srv-desc">Convert documentation websites, GitHub repositories, and PDFs into Claude AI skills with automatic conflict de...</div>
+  </div>
+  <div class="srv-meta">
+    <span class="srv-stars">&#9733; 10,796</span>
+    <span class="srv-cat">AI/LLM</span>
+    <span class="srv-lang">Python</span>
+  </div>
+</a>
+<a href="/servers/opensumi-core.html" class="srv">
+  <span class="srv-rank">#05</span>
+  <div class="srv-info">
+    <div class="srv-name">opensumi/core</div>
+    <div class="srv-desc">A framework helps you quickly build AI Native IDE products. MCP Client, supports Model Context Protocol (MCP) ...</div>
+  </div>
+  <div class="srv-meta">
+    <span class="srv-stars">&#9733; 3,609</span>
+    <span class="srv-cat">Code/Dev Tools</span>
+    <span class="srv-lang">TypeScript</span>
+  </div>
+</a>
+<a href="/servers/parcadei-continuous-claude-v3.html" class="srv">
+  <span class="srv-rank">#06</span>
+  <div class="srv-info">
+    <div class="srv-name">parcadei/Continuous-Claude-v3</div>
+    <div class="srv-desc">Context management for Claude Code. Hooks maintain state via ledgers and handoffs. MCP execution without conte...</div>
+  </div>
+  <div class="srv-meta">
+    <span class="srv-stars">&#9733; 3,606</span>
+    <span class="srv-cat">Code/Dev Tools</span>
+    <span class="srv-lang">Python</span>
+  </div>
+</a>
+<a href="/servers/liaokongvfx-mcp-chinese-getting-started-guide.html" class="srv">
+  <span class="srv-rank">#07</span>
+  <div class="srv-info">
+    <div class="srv-name">liaokongVFX/MCP-Chinese-Getting-Started-Guide</div>
+    <div class="srv-desc">Model Context Protocol(MCP) 编程极速入门</div>
+  </div>
+  <div class="srv-meta">
+    <span class="srv-stars">&#9733; 3,376</span>
+    <span class="srv-cat">Code/Dev Tools</span>
+    
+  </div>
+</a>
+<a href="/servers/agent-infra-sandbox.html" class="srv">
+  <span class="srv-rank">#08</span>
+  <div class="srv-info">
+    <div class="srv-name">agent-infra/sandbox</div>
+    <div class="srv-desc">All-in-One Sandbox for AI Agents that combines Browser, Shell, File, MCP and VSCode Server in a single Docker ...</div>
+  </div>
+  <div class="srv-meta">
+    <span class="srv-stars">&#9733; 3,023</span>
+    <span class="srv-cat">Code/Dev Tools</span>
+    <span class="srv-lang">Python</span>
+  </div>
+</a>
+<a href="/servers/sparfenyuk-mcp-proxy.html" class="srv">
+  <span class="srv-rank">#09</span>
+  <div class="srv-info">
+    <div class="srv-name">sparfenyuk/mcp-proxy</div>
+    <div class="srv-desc">A bridge between Streamable HTTP and stdio MCP transports</div>
+  </div>
+  <div class="srv-meta">
+    <span class="srv-stars">&#9733; 2,344</span>
+    <span class="srv-cat">Browser/Web</span>
+    <span class="srv-lang">Python</span>
+  </div>
+</a>
+<a href="/servers/bytebase-dbhub.html" class="srv">
+  <span class="srv-rank">#10</span>
+  <div class="srv-info">
+    <div class="srv-name">bytebase/dbhub</div>
+    <div class="srv-desc">Zero-dependency, token-efficient database MCP server for Postgres, MySQL, SQL Server, MariaDB, SQLite.</div>
+  </div>
+  <div class="srv-meta">
+    <span class="srv-stars">&#9733; 2,303</span>
+    <span class="srv-cat">Database</span>
+    <span class="srv-lang">TypeScript</span>
+  </div>
+</a>
+<a href="/servers/punitarani-fli.html" class="srv">
+  <span class="srv-rank">#11</span>
+  <div class="srv-info">
+    <div class="srv-name">punitarani/fli</div>
+    <div class="srv-desc">Google Flights MCP and Python Library</div>
+  </div>
+  <div class="srv-meta">
+    <span class="srv-stars">&#9733; 2,055</span>
+    <span class="srv-cat">API Integration</span>
+    <span class="srv-lang">Python</span>
+  </div>
+</a>
+<a href="/servers/chatmcp-mcpso.html" class="srv">
+  <span class="srv-rank">#12</span>
+  <div class="srv-info">
+    <div class="srv-name">chatmcp/mcpso</div>
+    <div class="srv-desc">directory for Awesome MCP Servers</div>
+  </div>
+  <div class="srv-meta">
+    <span class="srv-stars">&#9733; 1,977</span>
+    <span class="srv-cat">File System</span>
+    <span class="srv-lang">TypeScript</span>
+  </div>
+</a>
+<a href="/servers/samanhappy-mcphub.html" class="srv">
+  <span class="srv-rank">#13</span>
+  <div class="srv-info">
+    <div class="srv-name">samanhappy/mcphub</div>
+    <div class="srv-desc">A unified hub for centrally managing and dynamically orchestrating multiple MCP servers/APIs into separate end...</div>
+  </div>
+  <div class="srv-meta">
+    <span class="srv-stars">&#9733; 1,876</span>
+    <span class="srv-cat">API Integration</span>
+    <span class="srv-lang">TypeScript</span>
+  </div>
+</a>
+<a href="/servers/martin-ger-esp32-nat-router.html" class="srv">
+  <span class="srv-rank">#14</span>
+  <div class="srv-info">
+    <div class="srv-name">martin-ger/esp32_nat_router</div>
+    <div class="srv-desc">An AI-enabled NAT Router/Firewall for the ESP32</div>
+  </div>
+  <div class="srv-meta">
+    <span class="srv-stars">&#9733; 1,832</span>
+    <span class="srv-cat">Security</span>
+    <span class="srv-lang">C</span>
+  </div>
+</a>
+<a href="/servers/dicklesworthstone-mcp-agent-mail.html" class="srv">
+  <span class="srv-rank">#15</span>
+  <div class="srv-info">
+    <div class="srv-name">Dicklesworthstone/mcp_agent_mail</div>
+    <div class="srv-desc">Asynchronous coordination layer for AI coding agents: identities, inboxes, searchable threads, and advisory fi...</div>
+  </div>
+  <div class="srv-meta">
+    <span class="srv-stars">&#9733; 1,802</span>
+    <span class="srv-cat">Database</span>
+    <span class="srv-lang">Python</span>
+  </div>
+</a>
+<a href="/servers/joshuayoes-ios-simulator-mcp.html" class="srv">
+  <span class="srv-rank">#16</span>
+  <div class="srv-info">
+    <div class="srv-name">joshuayoes/ios-simulator-mcp</div>
+    <div class="srv-desc">MCP server for interacting with the iOS simulator</div>
+  </div>
+  <div class="srv-meta">
+    <span class="srv-stars">&#9733; 1,732</span>
+    <span class="srv-cat">Other</span>
+    <span class="srv-lang">JavaScript</span>
+  </div>
+</a>
+<a href="/servers/noopstudios-interactive-feedback-mcp.html" class="srv">
+  <span class="srv-rank">#17</span>
+  <div class="srv-info">
+    <div class="srv-name">noopstudios/interactive-feedback-mcp</div>
+    <div class="srv-desc">Interactive User Feedback MCP</div>
+  </div>
+  <div class="srv-meta">
+    <span class="srv-stars">&#9733; 1,688</span>
+    <span class="srv-cat">Other</span>
+    <span class="srv-lang">Python</span>
+  </div>
+</a>
+<a href="/servers/stacklok-toolhive.html" class="srv">
+  <span class="srv-rank">#18</span>
+  <div class="srv-info">
+    <div class="srv-name">stacklok/toolhive</div>
+    <div class="srv-desc">ToolHive makes deploying MCP servers easy, secure and fun</div>
+  </div>
+  <div class="srv-meta">
+    <span class="srv-stars">&#9733; 1,651</span>
+    <span class="srv-cat">DevOps</span>
+    <span class="srv-lang">Go</span>
+  </div>
+</a>
+<a href="/servers/timescale-pg-aiguide.html" class="srv">
+  <span class="srv-rank">#19</span>
+  <div class="srv-info">
+    <div class="srv-name">timescale/pg-aiguide</div>
+    <div class="srv-desc">MCP server and Claude plugin for Postgres skills and documentation. Helps AI coding tools generate better Post...</div>
+  </div>
+  <div class="srv-meta">
+    <span class="srv-stars">&#9733; 1,619</span>
+    <span class="srv-cat">Database</span>
+    <span class="srv-lang">Python</span>
+  </div>
+</a>
+<a href="/servers/f-mcptools.html" class="srv">
+  <span class="srv-rank">#20</span>
+  <div class="srv-info">
+    <div class="srv-name">f/mcptools</div>
+    <div class="srv-desc">A command-line interface for interacting with MCP (Model Context Protocol) servers using both stdio and HTTP t...</div>
+  </div>
+  <div class="srv-meta">
+    <span class="srv-stars">&#9733; 1,519</span>
+    <span class="srv-cat">Browser/Web</span>
+    <span class="srv-lang">Go</span>
+  </div>
+</a>
+</div>
+
+        <h2>Category Focus: Communication <span style="font-size:0.8rem;color:var(--text-dim);font-weight:400;">Weekly Spotlight</span></h2>
+        <p>A rotating deep dive into leading servers within the Communication ecosystem.</p>
+        <div class="srv-grid"><a href="/servers/sansan0-trendradar.html" class="srv">
+  <span class="srv-rank">#1</span>
+  <div class="srv-info">
+    <div class="srv-name">sansan0/TrendRadar</div>
+    <div class="srv-desc">⭐AI-driven public opinion &amp; trend monitor with multi-platform aggregation, RSS, and sm</div>
+  </div>
+  <div class="srv-meta">
+    <span class="srv-stars">&#9733; 48,893</span>
+    <span class="srv-cat">Communication</span>
+  </div>
+</a>
+<a href="/servers/78-xiaozhi-esp32.html" class="srv">
+  <span class="srv-rank">#2</span>
+  <div class="srv-info">
+    <div class="srv-name">78/xiaozhi-esp32</div>
+    <div class="srv-desc">An MCP-based chatbot | 一个基于MCP的聊天机器人</div>
+  </div>
+  <div class="srv-meta">
+    <span class="srv-stars">&#9733; 24,725</span>
+    <span class="srv-cat">Communication</span>
+  </div>
+</a>
+<a href="/servers/lharries-whatsapp-mcp.html" class="srv">
+  <span class="srv-rank">#3</span>
+  <div class="srv-info">
+    <div class="srv-name">lharries/whatsapp-mcp</div>
+    <div class="srv-desc">WhatsApp MCP server</div>
+  </div>
+  <div class="srv-meta">
+    <span class="srv-stars">&#9733; 5,407</span>
+    <span class="srv-cat">Communication</span>
+  </div>
+</a>
+<a href="/servers/svnscha-mcp-windbg.html" class="srv">
+  <span class="srv-rank">#4</span>
+  <div class="srv-info">
+    <div class="srv-name">svnscha/mcp-windbg</div>
+    <div class="srv-desc">Model Context Protocol for WinDBG</div>
+  </div>
+  <div class="srv-meta">
+    <span class="srv-stars">&#9733; 1,088</span>
+    <span class="srv-cat">Communication</span>
+  </div>
+</a>
+<a href="/servers/anil-matcha-awesome-openclaw.html" class="srv">
+  <span class="srv-rank">#5</span>
+  <div class="srv-info">
+    <div class="srv-name">Anil-matcha/awesome-openclaw</div>
+    <div class="srv-desc">A curated list of OpenClaw resources, tools, skills, tutorials &amp; articles. OpenClaw (f</div>
+  </div>
+  <div class="srv-meta">
+    <span class="srv-stars">&#9733; 978</span>
+    <span class="srv-cat">Communication</span>
+  </div>
+</a>
+<a href="/servers/chigwell-telegram-mcp.html" class="srv">
+  <span class="srv-rank">#6</span>
+  <div class="srv-info">
+    <div class="srv-name">chigwell/telegram-mcp</div>
+    <div class="srv-desc">Telegram MCP server powered by Telethon to let MCP clients read chats, manage groups, and </div>
+  </div>
+  <div class="srv-meta">
+    <span class="srv-stars">&#9733; 790</span>
+    <span class="srv-cat">Communication</span>
+  </div>
+</a>
+<a href="/servers/samuraigpt-awesome-openclaw.html" class="srv">
+  <span class="srv-rank">#7</span>
+  <div class="srv-info">
+    <div class="srv-name">SamurAIGPT/awesome-openclaw</div>
+    <div class="srv-desc">A curated list of OpenClaw resources, tools, skills, tutorials &amp; articles. OpenClaw (f</div>
+  </div>
+  <div class="srv-meta">
+    <span class="srv-stars">&#9733; 787</span>
+    <span class="srv-cat">Communication</span>
+  </div>
+</a>
+<a href="/servers/obot-platform-obot.html" class="srv">
+  <span class="srv-rank">#8</span>
+  <div class="srv-info">
+    <div class="srv-name">obot-platform/obot</div>
+    <div class="srv-desc">Complete MCP Platform -- Hosting, Registry, Gateway, and Chat Client</div>
+  </div>
+  <div class="srv-meta">
+    <span class="srv-stars">&#9733; 643</span>
+    <span class="srv-cat">Communication</span>
+  </div>
+</a>
+</div>
+
+        <h2>Explore by Category</h2>
+        <div class="cat-pills"><a href="/categories.html" class="cat-pill"><strong>12,634</strong> AI/LLM</a>
+<a href="/categories.html" class="cat-pill"><strong>6,034</strong> Other</a>
+<a href="/categories.html" class="cat-pill"><strong>3,302</strong> Code/Dev Tools</a>
+<a href="/categories.html" class="cat-pill"><strong>2,299</strong> API Integration</a>
+<a href="/categories.html" class="cat-pill"><strong>1,259</strong> Database</a>
+<a href="/categories.html" class="cat-pill"><strong>1,238</strong> Security</a>
+<a href="/categories.html" class="cat-pill"><strong>1,120</strong> Memory/Knowledge</a>
+<a href="/categories.html" class="cat-pill"><strong>1,004</strong> Browser/Web</a>
+<a href="/categories.html" class="cat-pill"><strong>622</strong> DevOps</a>
+<a href="/categories.html" class="cat-pill"><strong>557</strong> Search</a>
+<a href="/categories.html" class="cat-pill"><strong>549</strong> Data/Analytics</a>
+<a href="/categories.html" class="cat-pill"><strong>500</strong> File System</a>
+<a href="/categories.html" class="cat-pill"><strong>328</strong> Communication</a>
+<a href="/categories.html" class="cat-pill"><strong>3</strong> Media</a>
+<a href="/categories.html" class="cat-pill"><strong>3</strong> Finance</a>
+<a href="/categories.html" class="cat-pill"><strong>1</strong> Productivity</a>
+</div>
+        <p><a href="/categories.html">Browse all 16 categories on Protodex &#8594;</a></p>
+
+        <h2>Production Toolkits &amp; Quantitative Datasets</h2>
+        <div class="cta-stack">
+            <div class="cta-card">
+                <h3>&#128202; Polymarket Historical Dataset</h3>
+                <p>10.8M+ price ticks across 13,900+ prediction markets. 15-minute orderbook depth, CSV format. <strong>$19 one-time</strong>.</p>
+                <a href="https://manja8.gumroad.com/l/polymarket-data?utm_source=protodex&amp;utm_medium=blog&amp;utm_campaign=weekly-2026-11-30" target="_blank" class="cta-btn">Get Dataset &#8594;</a>
+            </div>
+            <div class="cta-card">
+                <h3>&#128187; Quant Algo Trading Engine</h3>
+                <p>Institutional Python trading harness with Dhan HQ, PropFirm Titan, and Polymarket arbitrage bot templates.</p>
+                <a href="https://manja8.gumroad.com/l/quant-algo-pack?utm_source=protodex&amp;utm_medium=blog&amp;utm_campaign=weekly-2026-11-30" target="_blank" class="cta-btn">View Quant Pack &#8594;</a>
+            </div>
+            <div class="cta-card">
+                <h3>&#9889; Fast-Track Verified Listing</h3>
+                <p>Get your MCP server indexed within 24 hours with a verified green security badge and prominent directory placement.</p>
+                <a href="/submit.html" class="cta-btn">Submit Server &#8594;</a>
+            </div>
+        </div>
+    </div>
+
+    <footer class="post-footer">
+        <p>Auto-generated weekly by Protodex Discovery Engine &middot; <a href="https://protodex.io">protodex.io</a> &middot; <a href="https://github.com/LuciferForge/mcp-directory">GitHub</a></p>
+    </footer>
+</body>
+</html>
