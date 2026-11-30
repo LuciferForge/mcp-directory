@@ -2,15 +2,17 @@
   "schema": "protodex.products.v1",
   "storefront_url": "https://protodex.io/store.html",
   "products": [
-    {"id": "stack-pack", "name": "Cursor & Claude Verified MCP Stack Pack", "price_usd": 19, "artifact": "products/protodex-verified-mcp-stack-pack.zip", "audience": ["human", "coding_agent"]},
-    {"id": "aegismesh-api", "name": "AegisMesh Pre-Flight Security Attestation API", "price_usd": 0, "pro_upgrade_usd": 199, "endpoint": "https://protodex.io/v1/attest/index.json", "audience": ["ai_agent", "security_agent"]},
-    {"id": "mcpify-skill", "name": "MCP-ify Any API (OpenAPI -> FastMCP Skill & CLI)", "price_usd": 19, "artifact": "products/protodex-mcpify-skill.zip", "audience": ["human", "coding_agent"]},
+    {"id": "stack-pack", "name": "Cursor & Claude Verified MCP Stack Pack (4 Runnable Stacks + Rules + Validator)", "price_usd": 19, "checkout_url": "https://manja8.gumroad.com/l/hqdwb", "audience": ["human", "coding_agent"]},
+    {"id": "mcpify-skill", "name": "MCP-ify Any API: OpenAPI to FastMCP Generator + Agent Skill", "price_usd": 19, "checkout_url": "https://manja8.gumroad.com/l/hftldu", "audience": ["human", "coding_agent"]},
+    {"id": "protodex-doctor", "name": "protodex-doctor: MCP Config Validator & Security Pre-Flight CLI", "price_usd": 15, "checkout_url": "https://manja8.gumroad.com/l/aqczekq", "audience": ["human", "coding_agent"]},
+    {"id": "creator-leads", "name": "Top 500 MCP Server Creators & DevRel Lead List (Enriched CSV)", "price_usd": 49, "checkout_url": "https://manja8.gumroad.com/l/opccgp", "audience": ["b2b_founder", "growth_agent"]},
+    {"id": "whitelabel-portal", "name": "Protodex White-Label Internal MCP Portal Kit (Private Company Catalog)", "price_usd": 79, "checkout_url": "https://manja8.gumroad.com/l/osnlwk", "audience": ["enterprise", "platform_team"]},
     {"id": "dataset-31k", "name": "The 31,500+ MCP Server Ecosystem Dataset (CSV, SQLite & JSON)", "price_usd": 29, "sample_endpoint": "https://protodex.io/v1/datasets/mcp-top100.json", "checkout_url": "https://manja8.gumroad.com/l/zcyee", "audience": ["human", "research_agent"]},
-    {"id": "polymarket-quant", "name": "Polymarket Prediction Trading Strategies & Quant Starter", "price_usd": 39, "checkout_url": "https://manja8.gumroad.com/l/ntdiq", "audience": ["human", "quant_agent"]},
-    {"id": "enterprise-registry", "name": "Enterprise Malware-Free MCP Registry Feed", "price_usd": 49, "endpoint": "https://protodex.io/v1/registry/enterprise-verified.json", "audience": ["enterprise", "ai_agent"]},
-    {"id": "creator-leads", "name": "Top 500 MCP Creator & DevRel Lead List", "price_usd": 49, "artifact": "products/protodex-creator-leads-top500.csv", "audience": ["b2b_founder", "growth_agent"]},
-    {"id": "protodex-doctor", "name": "protodex-doctor MCP Config Validator & Security CLI", "price_usd": 15, "artifact": "products/protodex-doctor.zip", "audience": ["human", "coding_agent"]},
-    {"id": "whitelabel-portal", "name": "White-Label Internal MCP Directory Portal Kit", "price_usd": 79, "artifact": "products/protodex-whitelabel-portal.zip", "audience": ["enterprise", "platform_team"]},
-    {"id": "starter-kit", "name": "Production MCP Server Starter Kit (Python & TypeScript)", "price_usd": 39, "checkout_url": "https://manja8.gumroad.com/l/bsboqh", "audience": ["human", "coding_agent"]}
+    {"id": "starter-kit", "name": "Production MCP Server Starter Kit & Boilerplate (Python & TypeScript)", "price_usd": 39, "checkout_url": "https://manja8.gumroad.com/l/bsboqh", "audience": ["human", "coding_agent"]},
+    {"id": "polymarket-quant", "name": "Polymarket Prediction Trading Strategies Bundle (Multi-Risk Tiers)", "price_usd": 39, "checkout_url": "https://manja8.gumroad.com/l/ntdiq", "audience": ["human", "quant_agent"]},
+    {"id": "protodex-ui-studio", "name": "Protodex UI Studio: 48+ Modern AI Agent & Developer Web Templates", "price_usd": 39, "checkout_url": "https://manja8.gumroad.com/l/lntzuo", "audience": ["human", "frontend_agent"]},
+    {"id": "clawguard-enterprise", "name": "ClawGuard-Enterprise Pro: Sub-1ms Autonomous AI Security Platform", "price_usd": 199, "checkout_url": "https://manja8.gumroad.com/l/zeyfad", "audience": ["enterprise", "security_agent"]},
+    {"id": "aegismesh-api", "name": "AegisMesh Pre-Flight Security Attestation API", "price_usd": 0, "endpoint": "https://protodex.io/v1/attest/index.json", "audience": ["ai_agent", "security_agent"]},
+    {"id": "enterprise-registry", "name": "Enterprise Malware-Free MCP Registry Feed", "price_usd": 0, "endpoint": "https://protodex.io/v1/registry/enterprise-verified.json", "audience": ["enterprise", "ai_agent"]}
   ]
 }
