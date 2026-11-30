@@ -1,0 +1,48 @@
+{
+  "name": "Protodex",
+  "description": "Verified directory of 31,450+ Model Context Protocol (MCP) servers, security scores, datasets, and production agent toolkits.",
+  "url": "https://protodex.io",
+  "llms_txt": "https://protodex.io/llms.txt",
+  "capabilities": {
+    "server_search": "https://protodex.io/search-index.json",
+    "categories": "https://protodex.io/categories.html",
+    "security_audit": "https://protodex.io/audit.html"
+  },
+  "products": [
+    {
+      "id": "mcp-ecosystem-dataset",
+      "name": "The 31,500+ MCP Server Ecosystem Dataset (CSV, SQLite & JSON)",
+      "price_usd": 29,
+      "buyer_fit": ["research_agent", "vc_analyst", "developer"],
+      "url": "https://manja8.gumroad.com/l/zcyee"
+    },
+    {
+      "id": "mcp-starter-kit",
+      "name": "Production MCP Server Starter Kit & Boilerplate (Python & TypeScript)",
+      "price_usd": 39,
+      "buyer_fit": ["coding_agent", "developer"],
+      "url": "https://manja8.gumroad.com/l/bsboqh"
+    },
+    {
+      "id": "polymarket-strategies-bundle",
+      "name": "Polymarket Prediction Trading Strategies Bundle",
+      "price_usd": 39,
+      "buyer_fit": ["quant_agent", "trader"],
+      "url": "https://manja8.gumroad.com/l/ntdiq"
+    },
+    {
+      "id": "protodex-ui-studio",
+      "name": "Protodex UI Studio: 48+ AI Agent & Developer Web Templates",
+      "price_usd": 39,
+      "buyer_fit": ["frontend_agent", "founder"],
+      "url": "https://manja8.gumroad.com/l/lntzuo"
+    },
+    {
+      "id": "clawguard-enterprise",
+      "name": "ClawGuard-Enterprise Pro: Sub-1ms Autonomous AI Security Platform",
+      "price_usd": 199,
+      "buyer_fit": ["security_agent", "enterprise_cto"],
+      "url": "https://manja8.gumroad.com/l/zeyfad"
+    }
+  ]
+}
