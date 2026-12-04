@@ -17,6 +17,7 @@ from html import escape
 from urllib.parse import quote
 
 from server_documentation_engine import generate_server_overview_html, CURATED_SERVER_DOCS
+from platform_home import build_platform_home
 
 ROOT_DIR = Path(__file__).resolve().parent
 SITE_DIR = str(ROOT_DIR / "docs")
@@ -4885,11 +4886,12 @@ def main():
     os.makedirs(os.path.join(SITE_DIR, "servers"), exist_ok=True)
     os.makedirs(os.path.join(SITE_DIR, "category"), exist_ok=True)
 
-    # Build home page
-    print("Building home page...")
-    write(os.path.join(SITE_DIR, "index.html"), build_home(servers, cat_counts))
+    # Build platform home page (index.html) and classic MCP directory subpage (directory.html)
+    print("Building home page & MCP directory subpage...")
+    write(os.path.join(SITE_DIR, "directory.html"), build_home(servers, cat_counts))
+    write(os.path.join(SITE_DIR, "index.html"), build_platform_home(servers, cat_counts))
     if "--home-only" in sys.argv:
-        print("Home page only built successfully!")
+        print("Home page and directory subpage built successfully!")
         return
 
     # Build categories index
