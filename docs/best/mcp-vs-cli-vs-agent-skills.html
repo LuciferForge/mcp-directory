@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MCP vs CLI vs Agent Skills (SKILL.md): Token Cost &amp; Architecture Benchmark | Protodex</title>
+  <meta name="description" content="When should AI coding agents use an MCP server, a CLI tool, or a SKILL.md file? Compare context token overhead, OAuth support, and latency." />
+  <link rel="canonical" href="https://protodex.io/best/mcp-vs-cli-vs-agent-skills.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="MCP vs CLI vs Agent Skills (SKILL.md): Token Cost &amp; Architecture Benchmark" />
+  <meta property="og:description" content="When should AI coding agents use an MCP server, a CLI tool, or a SKILL.md file? Compare context token overhead, OAuth support, and latency." />
+  <meta property="og:url" content="https://protodex.io/best/mcp-vs-cli-vs-agent-skills.html" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "MCP vs CLI vs Agent Skills (SKILL.md): Token Cost &amp; Architecture Benchmark",
+    "description": "When should AI coding agents use an MCP server, a CLI tool, or a SKILL.md file? Compare context token overhead, OAuth support, and latency.",
+    "author": { "@type": "Person", "name": "Manjunath G" },
+    "publisher": { "@type": "Organization", "name": "Protodex" }
+  }
+  </script>
+  <script async defer src="https://scripts.simpleanalyticscdn.com/latest.js"></script>
+  <style>
+    :root { --bg:#04070d; --card:#0a101b; --border:rgba(148,163,184,0.16); --text:#f1f5f9; --muted:#94a3b8; --cyan:#2dd9e0; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { background:var(--bg); color:var(--text); font-family:system-ui,-apple-system,sans-serif; line-height:1.7; padding:2rem 1rem; }
+    .wrap { max-width:820px; margin:0 auto; }
+    nav { display:flex; justify-content:space-between; flex-wrap:wrap; gap:1rem; padding-bottom:1.2rem; border-bottom:1px solid var(--border); margin-bottom:2rem; font-size:0.9rem; }
+    a { color:var(--cyan); text-decoration:none; }
+    .tag { display:inline-block; font-size:0.75rem; font-family:monospace; color:var(--cyan); border:1px solid rgba(45,217,224,0.3); padding:0.2rem 0.6rem; border-radius:999px; margin-bottom:0.8rem; }
+    h1 { font-size:2rem; line-height:1.2; margin-bottom:0.8rem; }
+    .lead { color:var(--muted); font-size:1.05rem; margin-bottom:2rem; }
+    h2 { font-size:1.35rem; margin:2rem 0 0.75rem; color:#fff; }
+    p, li { color:#cbd5e1; margin-bottom:0.8rem; }
+    ul, ol { padding-left:1.35rem; margin-bottom:1.2rem; }
+    code { background:#0f1726; padding:0.15rem 0.4rem; border-radius:5px; color:var(--cyan); font-size:0.88em; }
+    table { width:100%; border-collapse:collapse; margin:1.2rem 0; background:var(--card); border:1px solid var(--border); }
+    th, td { text-align:left; padding:0.7rem 0.85rem; border-bottom:1px solid var(--border); font-size:0.9rem; }
+    th { color:#fff; background:rgba(255,255,255,0.03); }
+    .cta-box { margin-top:2.5rem; background:var(--card); border:1px solid var(--border); border-radius:12px; padding:1.4rem; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a href="/"><strong>PROTODEX.IO</strong></a>
+      <div style="display:flex;gap:1.2rem;">
+        <a href="/#security">Security Scanner</a>
+        <a href="/store.html">Storefront</a>
+        <a href="/directory.html">MCP Directory</a>
+      </div>
+    </nav>
+    <span class="tag">ARCHITECTURE BENCHMARK</span>
+    <h1>MCP vs CLI vs Agent Skills (SKILL.md): Token Cost &amp; Architecture Benchmark</h1>
+    <p class="lead">When should AI coding agents use an MCP server, a CLI tool, or a SKILL.md file? Compare context token overhead, OAuth support, and latency.</p>
+    
+<h2>The Context-Bloat Problem</h2>
+<p>Connecting 10+ MCP servers to Cursor or Claude Desktop often injects 60 to 100+ JSON tool schemas into the system prompt before you even ask a question. That wastes thousands of input tokens on every turn and degrades tool-selection accuracy.</p>
+
+<h2>MCP vs. CLI vs. SKILL.md Comparison</h2>
+<table>
+  <thead><tr><th>Dimension</th><th>MCP Server</th><th>Agent CLI Tool</th><th>SKILL.md / Rules</th></tr></thead>
+  <tbody>
+    <tr><td><strong>Context Token Overhead</strong></td><td>High (full JSON schemas)</td><td>Very Low (on-demand help)</td><td>Low–Medium (markdown)</td></tr>
+    <tr><td><strong>OAuth &amp; Stateful Sessions</strong></td><td>Native &amp; Strong</td><td>Manual token files</td><td>None</td></tr>
+    <tr><td><strong>Best Use Case</strong></td><td>Interactive DBs, SaaS OAuth, Browserbase</td><td>Git, Docker, builds, scripted runs</td><td>Workflow playbooks &amp; guardrails</td></tr>
+    <tr><td><strong>Security Risk</strong></td><td>SSRF, unbounded tool args</td><td>Arbitrary shell execution</td><td>Prompt injection, curl|bash</td></tr>
+  </tbody>
+</table>
+
+<h2>Recommended Rule of Thumb</h2>
+<ul>
+  <li><strong>Keep 3–4 scoped MCP servers per project</strong> in <code>.cursor/mcp.json</code> rather than 15 global servers.</li>
+  <li><strong>Use CLIs</strong> when deterministic scripts or local binaries already exist.</li>
+  <li><strong>Grab tested, zero-bloat configs:</strong> <a href="https://manja8.gumroad.com/l/hqdwb">Cursor &amp; Claude Verified MCP Stack Pack ($19)</a> or browse <a href="/#stacks">Protodex Stack Hub</a>.</li>
+</ul>
+
+    <div class="cta-box">
+      <strong>Explore Protodex Platform:</strong>
+      <p style="margin-top:0.4rem;margin-bottom:0;">Test live <code>/v1/attest</code> endpoints on the <a href="/">Homepage</a>, browse <a href="/store.html">Agent Toolkits ($15–$79)</a>, or search 31,450+ servers in the <a href="/directory.html">MCP Directory</a>.</p>
+    </div>
+  </div>
+</body>
+</html>

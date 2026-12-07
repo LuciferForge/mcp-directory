@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Polymarket API, Historical Data &amp; Quant Agent Tools Guide (2027) | Protodex</title>
+  <meta name="description" content="Build quantitative Polymarket research and trading agents using SQLite, historical probability datasets, and Kelly-sizing risk guardrails." />
+  <link rel="canonical" href="https://protodex.io/best/polymarket-api-and-quant-tools.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Polymarket API, Historical Data &amp; Quant Agent Tools Guide (2027)" />
+  <meta property="og:description" content="Build quantitative Polymarket research and trading agents using SQLite, historical probability datasets, and Kelly-sizing risk guardrails." />
+  <meta property="og:url" content="https://protodex.io/best/polymarket-api-and-quant-tools.html" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Polymarket API, Historical Data &amp; Quant Agent Tools Guide (2027)",
+    "description": "Build quantitative Polymarket research and trading agents using SQLite, historical probability datasets, and Kelly-sizing risk guardrails.",
+    "author": { "@type": "Person", "name": "Manjunath G" },
+    "publisher": { "@type": "Organization", "name": "Protodex" }
+  }
+  </script>
+  <script async defer src="https://scripts.simpleanalyticscdn.com/latest.js"></script>
+  <style>
+    :root { --bg:#04070d; --card:#0a101b; --border:rgba(148,163,184,0.16); --text:#f1f5f9; --muted:#94a3b8; --cyan:#2dd9e0; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { background:var(--bg); color:var(--text); font-family:system-ui,-apple-system,sans-serif; line-height:1.7; padding:2rem 1rem; }
+    .wrap { max-width:820px; margin:0 auto; }
+    nav { display:flex; justify-content:space-between; flex-wrap:wrap; gap:1rem; padding-bottom:1.2rem; border-bottom:1px solid var(--border); margin-bottom:2rem; font-size:0.9rem; }
+    a { color:var(--cyan); text-decoration:none; }
+    .tag { display:inline-block; font-size:0.75rem; font-family:monospace; color:var(--cyan); border:1px solid rgba(45,217,224,0.3); padding:0.2rem 0.6rem; border-radius:999px; margin-bottom:0.8rem; }
+    h1 { font-size:2rem; line-height:1.2; margin-bottom:0.8rem; }
+    .lead { color:var(--muted); font-size:1.05rem; margin-bottom:2rem; }
+    h2 { font-size:1.35rem; margin:2rem 0 0.75rem; color:#fff; }
+    p, li { color:#cbd5e1; margin-bottom:0.8rem; }
+    ul, ol { padding-left:1.35rem; margin-bottom:1.2rem; }
+    code { background:#0f1726; padding:0.15rem 0.4rem; border-radius:5px; color:var(--cyan); font-size:0.88em; }
+    table { width:100%; border-collapse:collapse; margin:1.2rem 0; background:var(--card); border:1px solid var(--border); }
+    th, td { text-align:left; padding:0.7rem 0.85rem; border-bottom:1px solid var(--border); font-size:0.9rem; }
+    th { color:#fff; background:rgba(255,255,255,0.03); }
+    .cta-box { margin-top:2.5rem; background:var(--card); border:1px solid var(--border); border-radius:12px; padding:1.4rem; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a href="/"><strong>PROTODEX.IO</strong></a>
+      <div style="display:flex;gap:1.2rem;">
+        <a href="/#security">Security Scanner</a>
+        <a href="/store.html">Storefront</a>
+        <a href="/directory.html">MCP Directory</a>
+      </div>
+    </nav>
+    <span class="tag">QUANT & PREDICTION MARKETS</span>
+    <h1>Polymarket API, Historical Data &amp; Quant Agent Tools Guide (2027)</h1>
+    <p class="lead">Build quantitative Polymarket research and trading agents using SQLite, historical probability datasets, and Kelly-sizing risk guardrails.</p>
+    
+<h2>Why Prediction Market Bots Fail Without Historical Calibration</h2>
+<p>In binary prediction markets, an 80% win rate can still lose money if tail losses wipe out 5x small wins. Reliable Polymarket quant systems combine historical orderbook/resolution data with strict position sizing and on-chain P&amp;L reconciliation.</p>
+
+<h2>Minimal Quant Agent Stack</h2>
+<ul>
+  <li><strong>Local Analytics DB:</strong> <code>mcp-server-sqlite</code> for storing historical odds, fills, and resolution outcomes.</li>
+  <li><strong>Live Market Fetching:</strong> Rate-limited HTTP fetchers paired with Gamma / CLOB market endpoints.</li>
+  <li><strong>Strict Risk Rules:</strong> Enforce liquidity depth checks and Kelly fraction caps inside <code>.cursor/rules/</code>.</li>
+</ul>
+
+<h2>Datasets &amp; Strategy Bundles</h2>
+<p>Explore our <a href="/datasets/polymarket-historical.html">Polymarket Historical Dataset Overview</a> or grab the complete <a href="https://manja8.gumroad.com/l/ntdiq">Polymarket Prediction Trading Strategies Bundle ($39)</a> on our <a href="/store.html">Storefront</a>.</p>
+
+    <div class="cta-box">
+      <strong>Explore Protodex Platform:</strong>
+      <p style="margin-top:0.4rem;margin-bottom:0;">Test live <code>/v1/attest</code> endpoints on the <a href="/">Homepage</a>, browse <a href="/store.html">Agent Toolkits ($15–$79)</a>, or search 31,450+ servers in the <a href="/directory.html">MCP Directory</a>.</p>
+    </div>
+  </div>
+</body>
+</html>

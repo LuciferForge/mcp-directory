@@ -5,6 +5,48 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Protodex — AI Agent Security, API Marketplace &amp; Curated Stack Hub</title>
   <meta name="description" content="Verify AI agent supply chains, query live /v1/attest security APIs, and deploy curated Cursor &amp; Claude stacks. Includes the 31,450+ MCP Server Directory." />
+  <link rel="canonical" href="https://protodex.io/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://protodex.io/" />
+  <meta property="og:title" content="Protodex — AI Agent Security, API Marketplace &amp; Curated Stack Hub" />
+  <meta property="og:description" content="Pre-flight supply-chain security for SKILL.md, .cursor/rules, and MCPs. Live /v1/attest APIs &amp; curated zero-bloat stacks." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@gmanjuu" />
+  <meta name="twitter:title" content="Protodex — AI Agent Security, APIs &amp; Curated Stacks" />
+  <meta name="twitter:description" content="Audit AI agent tools before execution, query /v1/attest security verdicts, and deploy zero-bloat Cursor &amp; Claude stacks." />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "name": "Protodex",
+        "url": "https://protodex.io/"
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How do I audit an MCP server or SKILL.md for security risks before connecting?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Query Protodex's free AegisMesh pre-flight API at https://protodex.io/v1/attest/{slug}.json or paste snippets into the scanner at https://protodex.io/#security to detect SSRF, pipe-to-shell commands, and credential leaks."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "When should AI agents use an MCP server vs a CLI or Agent Skill?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Use MCP servers for stateful OAuth or exploratory integrations, and use CLIs or SKILL.md files for scripted tasks to avoid loading 80+ tool schemas into your context window."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
@@ -384,7 +426,15 @@ python protodex_doctor.py ~/.cursor/mcp.json</code></pre>
   </main>
 
   <footer>
-    <p>Protodex.io — AI Agent Security, Data Feeds &amp; Curated Stacks · <a href="/directory.html" style="color:var(--cyan)">MCP Directory</a> · <a href="/llms.txt" style="color:var(--cyan)">/llms.txt</a> · <a href="/v1/openapi.json" style="color:var(--cyan)">OpenAPI 3.1</a></p>
+    <p style="margin-bottom:0.75rem;">
+      <strong>Engineering Guides:</strong>
+      <a href="/best/ai-agent-security-checklist.html" style="color:var(--cyan)">Agent Security Checklist</a> ·
+      <a href="/best/mcp-vs-cli-vs-agent-skills.html" style="color:var(--cyan)">MCP vs CLI vs Skills</a> ·
+      <a href="/best/best-cursor-rules-and-claude-skills.html" style="color:var(--cyan)">Best .cursor/rules &amp; Skills</a> ·
+      <a href="/best/polymarket-api-and-quant-tools.html" style="color:var(--cyan)">Polymarket Quant Tools</a> ·
+      <a href="/best/mcp-servers-for-cursor.html" style="color:var(--cyan)">Cursor MCP Guide</a>
+    </p>
+    <p>Protodex.io — AI Agent Security, Data Feeds &amp; Curated Stacks · <a href="/directory.html" style="color:var(--cyan)">MCP Directory</a> · <a href="/blog/" style="color:var(--cyan)">Blog</a> · <a href="/llms.txt" style="color:var(--cyan)">/llms.txt</a> · <a href="/v1/openapi.json" style="color:var(--cyan)">OpenAPI 3.1</a></p>
   </footer>
 
   <script>
