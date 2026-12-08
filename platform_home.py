@@ -469,6 +469,9 @@ def build_platform_home(servers, cat_counts) -> str:
       <a href="/best/mcp-servers-for-cursor.html" style="color:var(--cyan)">Cursor MCP Guide</a>
     </p>
     <p>Protodex.io — AI Agent Security, Data Feeds &amp; Curated Stacks · <a href="/directory.html" style="color:var(--cyan)">MCP Directory</a> · <a href="/blog/" style="color:var(--cyan)">Blog</a> · <a href="/llms.txt" style="color:var(--cyan)">/llms.txt</a> · <a href="/v1/openapi.json" style="color:var(--cyan)">OpenAPI 3.1</a></p>
+    <div style="margin-top:1rem;display:flex;justify-content:center;">
+      <a href="https://www.simpleanalytics.com/?utm_source=protodex.io&utm_content=badge" referrerpolicy="origin" target="_blank" rel="noopener"><img src="https://simpleanalyticsbadges.com/protodex.io?background=0a101b&text=94a3b8&logo=2dd9e0&radius=6&counter=false" width="210" height="50" alt="Simple Analytics" loading="lazy" referrerpolicy="no-referrer" crossorigin="anonymous" /></a>
+    </div>
   </footer>
 
   <script>
