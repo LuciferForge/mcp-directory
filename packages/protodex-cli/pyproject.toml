@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "protodex-cli"
+version = "0.1.0"
+description = "Pre-flight MCP & AI Agent config validator (protodex-doctor) and OpenAPI-to-FastMCP generator (protodex-mcpify)."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Manjunath G", email = "founder@protodex.io"}]
+keywords = ["mcp", "cursor", "claude", "ai-agents", "security", "openapi", "protodex"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "Topic :: Software Development :: Build Tools",
+  "Topic :: Security",
+  "Programming Language :: Python :: 3",
+]
+
+[project.urls]
+Homepage = "https://protodex.io"
+Documentation = "https://protodex.io/solutions/"
+Repository = "https://github.com/LuciferForge/mcp-directory"
+
+[project.scripts]
+protodex-doctor = "protodex_cli.cli:doctor_main"
+protodex-mcpify = "protodex_cli.cli:mcpify_main"

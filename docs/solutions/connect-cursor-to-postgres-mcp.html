@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>How to Connect Cursor to PostgreSQL Safely (MCP Config) | Protodex</title>
+  <meta name="description" content="Read-only &amp; scoped PostgreSQL mcp.json configuration for Cursor and Claude Desktop." />
+  <link rel="canonical" href="https://protodex.io/solutions/connect-cursor-to-postgres-mcp.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="How to Connect Cursor to PostgreSQL Safely (MCP Config)" />
+  <meta property="og:description" content="Read-only &amp; scoped PostgreSQL mcp.json configuration for Cursor and Claude Desktop." />
+  <meta property="og:url" content="https://protodex.io/solutions/connect-cursor-to-postgres-mcp.html" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "TechArticle",
+    "headline": "How to Connect Cursor to PostgreSQL Safely (MCP Config)",
+    "description": "Read-only &amp; scoped PostgreSQL mcp.json configuration for Cursor and Claude Desktop.",
+    "url": "https://protodex.io/solutions/connect-cursor-to-postgres-mcp.html",
+    "author": { "@type": "Person", "name": "Manjunath G" },
+    "publisher": { "@type": "Organization", "name": "Protodex" }
+  }
+  </script>
+  <script async defer src="https://scripts.simpleanalyticscdn.com/latest.js"></script>
+  <style>
+    :root { --bg:#04070d; --card:#0a101b; --border:rgba(148,163,184,0.16); --text:#f1f5f9; --muted:#94a3b8; --cyan:#2dd9e0; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { background:var(--bg); color:var(--text); font-family:system-ui,-apple-system,sans-serif; line-height:1.7; padding:2rem 1rem; }
+    .wrap { max-width:820px; margin:0 auto; }
+    nav { display:flex; justify-content:space-between; flex-wrap:wrap; gap:1rem; padding-bottom:1rem; border-bottom:1px solid var(--border); margin-bottom:2rem; font-size:0.9rem; }
+    a { color:var(--cyan); text-decoration:none; }
+    .tag { display:inline-block; font-size:0.74rem; font-family:monospace; color:var(--cyan); border:1px solid rgba(45,217,224,0.3); padding:0.2rem 0.6rem; border-radius:999px; margin-bottom:0.8rem; }
+    h1 { font-size:1.95rem; line-height:1.2; margin-bottom:0.8rem; }
+    .lead { color:var(--muted); font-size:1.03rem; margin-bottom:1.8rem; }
+    h2 { font-size:1.25rem; margin:1.8rem 0 0.65rem; color:#fff; }
+    p { color:#cbd5e1; margin-bottom:0.9rem; }
+    pre { background:#03060c; border:1px solid var(--border); border-radius:10px; padding:1rem; overflow-x:auto; color:var(--cyan); font-size:0.86rem; margin-bottom:1.2rem; }
+    .cta { margin-top:2rem; background:var(--card); border:1px solid var(--border); border-radius:12px; padding:1.3rem; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a href="/"><strong>PROTODEX.IO</strong></a>
+      <div style="display:flex;gap:1.2rem;">
+        <a href="/solutions/">All Solutions</a>
+        <a href="/#security">Security Scanner</a>
+        <a href="/store.html">Toolkits</a>
+        <a href="/directory.html">Directory</a>
+      </div>
+    </nav>
+    <span class="tag">Database</span>
+    <h1>How to Connect Cursor to PostgreSQL Safely (MCP Config)</h1>
+    <p class="lead">Read-only &amp; scoped PostgreSQL mcp.json configuration for Cursor and Claude Desktop.</p>
+
+    <h2>1. Copy-Paste Command / Endpoint</h2>
+    <pre><code>npx -y @modelcontextprotocol/server-postgres postgresql://readonly_user:pass@localhost:5432/app</code></pre>
+
+    <h2>2. Recommended Guardrail Rule (<code>.cursor/rules/</code>)</h2>
+    <pre><code>Use a dedicated read-only PostgreSQL role and always include LIMIT clauses on exploratory queries.</code></pre>
+
+    <h2>3. Pre-Flight Safety Check</h2>
+    <p>Before running third-party agent tools in production, verify permissions and SSRF/shell-pipe safety using the <a href="/#security">AegisMesh Security Scanner</a> or <a href="https://manja8.gumroad.com/l/aqczekq">protodex-doctor CLI ($15)</a>.</p>
+
+    <div class="cta">
+      <strong>Ready-to-Deploy Bundles:</strong>
+      <p style="margin-top:0.35rem;margin-bottom:0;">Get all 4 verified Cursor/Claude stacks + <code>.cursor/rules</code> in the <a href="https://manja8.gumroad.com/l/hqdwb">Verified MCP Stack Pack ($19)</a> or browse <a href="/store.html">all Protodex Toolkits</a>.</p>
+    </div>
+  </div>
+</body>
+</html>

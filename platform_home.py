@@ -462,6 +462,7 @@ def build_platform_home(servers, cat_counts) -> str:
   <footer>
     <p style="margin-bottom:0.75rem;">
       <strong>Engineering Guides:</strong>
+      <a href="/solutions/" style="color:var(--cyan)">25 Copy-Paste Solutions</a> ·
       <a href="/best/ai-agent-security-checklist.html" style="color:var(--cyan)">Agent Security Checklist</a> ·
       <a href="/best/mcp-vs-cli-vs-agent-skills.html" style="color:var(--cyan)">MCP vs CLI vs Skills</a> ·
       <a href="/best/best-cursor-rules-and-claude-skills.html" style="color:var(--cyan)">Best .cursor/rules &amp; Skills</a> ·

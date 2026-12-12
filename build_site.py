@@ -2914,6 +2914,9 @@ def build_server_page(server, related):
         <div class="server-grid">{cards}</div>
     </div>"""
 
+    if int(stars or 0) < 10 and not server.get("build_page") and not server.get("install_config"):
+        extra_head += '\n<meta name="robots" content="noindex, follow">'
+
     html = html_head(title, page_desc, f"/servers/{slug}.html", extra_head)
     html += html_header()
     install_config = generate_install_config(server)
@@ -4327,15 +4330,17 @@ def build_sitemap(servers, categories):
     urls.append(f"{SITE_URL}/home-loan-eligibility-calculator/")
     urls.append(f"{SITE_URL}/swp-calculator/")
 
-    # Curated High-Intent Guides
-    urls.append(f"{SITE_URL}/best/mcp-servers-for-cursor.html")
-    urls.append(f"{SITE_URL}/best/mcp-servers-for-claude.html")
-    urls.append(f"{SITE_URL}/best/database-mcp-servers.html")
-
-    # Blog: index + every post (md-generated and orphan HTML) — previously missing,
-    # so ~70 posts were unreachable via sitemap.
-    urls.append(f"{SITE_URL}/blog/")
+    # Platform Subpages & Curated High-Intent Guides
+    urls.append(f"{SITE_URL}/directory.html")
+    urls.append(f"{SITE_URL}/store.html")
     import glob as _glob
+    for gp in sorted(_glob.glob(os.path.join(SITE_DIR, "best", "*.html"))):
+        urls.append(f"{SITE_URL}/best/{os.path.basename(gp)}")
+    for sp in sorted(_glob.glob(os.path.join(SITE_DIR, "solutions", "*.html"))):
+        urls.append(f"{SITE_URL}/solutions/{os.path.basename(sp)}")
+
+    # Blog: index + every post (md-generated and orphan HTML)
+    urls.append(f"{SITE_URL}/blog/")
     for bp in sorted(_glob.glob(os.path.join(SITE_DIR, "blog", "*.html"))):
         name = os.path.basename(bp)
         if name == "index.html":
@@ -4348,8 +4353,13 @@ def build_sitemap(servers, categories):
 
     for s in servers:
         if isinstance(s, tuple):
-            slug = os.path.splitext(os.path.basename(s[0]))[0] if isinstance(s[0], str) and s[0].endswith(".html") else slugify(s[1]["repo"].replace("/", "-"))
+            srv = s[1]
+            if int(srv.get("stars") or 0) < 10 and not srv.get("build_page") and not srv.get("install_config"):
+                continue
+            slug = os.path.splitext(os.path.basename(s[0]))[0] if isinstance(s[0], str) and s[0].endswith(".html") else slugify(srv["repo"].replace("/", "-"))
         elif isinstance(s, dict):
+            if int(s.get("stars") or 0) < 10 and not s.get("build_page") and not s.get("install_config"):
+                continue
             slug = slugify(s["repo"].replace("/", "-"))
         else:
             slug = str(s)
