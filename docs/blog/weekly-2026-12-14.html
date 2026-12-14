@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MCP Server Weekly #29: Featuring Upsonic &amp; git-mcp (Dec 14, 2026) — Protodex Blog</title>
+    <meta name="description" content="Protodex MCP Server Weekly #29 (Dec 14, 2026): 20 fresh Model Context Protocol servers across 16 categories, featuring Upsonic &amp; git-mcp and weekly spotlight on Finance.">
+    <meta property="og:title" content="MCP Server Weekly #29: Featuring Upsonic &amp; git-mcp (Dec 14, 2026)">
+    <meta property="og:description" content="Protodex MCP Server Weekly #29 (Dec 14, 2026): 20 fresh Model Context Protocol servers across 16 categories, featuring Upsonic &amp; git-mcp and weekly spotlight on Finance.">
+    <meta property="og:url" content="https://protodex.io/blog/weekly-2026-12-14.html">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Protodex">
+    <meta property="og:image" content="https://protodex.io/og/protodex.png">
+    <link rel="canonical" href="https://protodex.io/blog/weekly-2026-12-14.html">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>&#9889;</text></svg>">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+:root {
+    --bg: #06060a;
+    --bg-card: #0f0f14;
+    --bg-card-hover: #16161d;
+    --border: #1e1e2a;
+    --border-hover: #2d2d3f;
+    --text: #f0f0f5;
+    --text-muted: #8888a0;
+    --text-dim: #55556a;
+    --accent: #2DD9E0;
+    --accent-glow: rgba(45, 217, 224, 0.15);
+    --accent2: #7B61FF;
+    --yellow: #FFD93D;
+    --blue: #5B8DEF;
+    --font: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    --mono: 'JetBrains Mono', monospace;
+    --radius: 10px;
+    --radius-lg: 16px;
+}
+* { margin:0; padding:0; box-sizing:border-box; }
+html { scroll-behavior:smooth; }
+body { font-family:var(--font); background:var(--bg); color:var(--text); line-height:1.6; -webkit-font-smoothing:antialiased; }
+a { color:var(--accent); text-decoration:none; }
+a:hover { opacity:0.88; }
+
+.nav { padding:14px 24px; border-bottom:1px solid var(--border); display:flex; align-items:center; gap:20px; position:sticky; top:0; background:rgba(6,6,10,0.92); backdrop-filter:blur(12px); z-index:100; }
+.nav-logo { font-weight:800; font-size:1.05rem; color:var(--text); letter-spacing:-0.5px; }
+.nav a { color:var(--text-dim); font-size:0.85rem; transition:color 0.15s; }
+.nav a:hover { color:var(--text); }
+
+.post-hero { position:relative; padding:64px 24px 40px; text-align:center; overflow:hidden; }
+.post-hero::before { content:''; position:absolute; top:0; left:50%; transform:translateX(-50%); width:600px; height:500px; background:radial-gradient(circle, rgba(45,217,224,0.08) 0%, transparent 70%); pointer-events:none; }
+.post-badge { display:inline-flex; align-items:center; gap:8px; background:var(--accent-glow); border:1px solid rgba(45,217,224,0.3); border-radius:20px; padding:6px 16px; font-size:0.75rem; font-weight:700; color:var(--accent); text-transform:uppercase; letter-spacing:0.8px; margin-bottom:20px; }
+.post-badge .pulse { width:7px; height:7px; border-radius:50%; background:var(--accent); box-shadow:0 0 8px var(--accent); }
+.post-title { font-size:2.2rem; font-weight:800; letter-spacing:-1.2px; line-height:1.2; max-width:800px; margin:0 auto 16px; }
+.post-title .gradient { background:linear-gradient(135deg, #2DD9E0 0%, #7B61FF 50%, #FFD93D 100%); -webkit-background-clip:text; -webkit-text-fill-color:transparent; background-clip:text; }
+.post-subtitle { color:var(--text-muted); font-size:1rem; max-width:640px; margin:0 auto; line-height:1.6; }
+
+.stats-bar { display:flex; justify-content:center; gap:36px; padding:18px 24px; border-top:1px solid var(--border); border-bottom:1px solid var(--border); flex-wrap:wrap; }
+.stat { text-align:center; }
+.stat-value { font-family:var(--mono); font-size:1.35rem; font-weight:700; color:var(--accent); }
+.stat-label { font-size:0.72rem; color:var(--text-dim); text-transform:uppercase; letter-spacing:0.8px; margin-top:2px; }
+
+.post-body { max-width:820px; margin:0 auto; padding:48px 24px; }
+.post-body h2 { font-size:1.3rem; font-weight:700; letter-spacing:-0.3px; margin:44px 0 16px; padding-bottom:10px; border-bottom:1px solid var(--border); display:flex; align-items:center; justify-content:space-between; }
+.post-body h2:first-child { margin-top:0; }
+.post-body p { color:var(--text-muted); margin-bottom:18px; font-size:0.95rem; }
+
+.srv-grid { display:grid; grid-template-columns:1fr; gap:10px; margin:20px 0 36px; }
+.srv { display:flex; align-items:center; gap:14px; padding:14px 18px; background:var(--bg-card); border:1px solid var(--border); border-radius:var(--radius); transition:all 0.15s ease; color:inherit; }
+.srv:hover { border-color:var(--accent); transform:translateX(3px); background:var(--bg-card-hover); }
+.srv-rank { font-family:var(--mono); font-size:0.85rem; color:var(--text-dim); min-width:28px; font-weight:600; }
+.srv-info { flex:1; min-width:0; }
+.srv-name { font-weight:600; font-size:0.92rem; color:var(--text); white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.srv-desc { color:var(--text-muted); font-size:0.8rem; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; margin-top:3px; }
+.srv-meta { display:flex; gap:10px; align-items:center; flex-shrink:0; }
+.srv-stars { font-family:var(--mono); font-size:0.82rem; color:var(--yellow); font-weight:600; }
+.srv-cat { font-size:0.72rem; padding:3px 8px; border-radius:12px; background:rgba(123,97,255,0.14); color:var(--accent2); font-weight:500; white-space:nowrap; }
+.srv-lang { font-size:0.72rem; color:var(--text-dim); }
+
+.cat-pills { display:flex; flex-wrap:wrap; gap:8px; margin:16px 0 32px; }
+.cat-pill { display:flex; align-items:center; gap:6px; padding:6px 14px; background:var(--bg-card); border:1px solid var(--border); border-radius:20px; font-size:0.8rem; color:var(--text-muted); transition:border-color 0.15s; }
+.cat-pill:hover { border-color:var(--accent); color:var(--text); }
+.cat-pill strong { color:var(--text); font-family:var(--mono); }
+
+.cta-stack { display:grid; grid-template-columns:repeat(auto-fit, minmax(240px, 1fr)); gap:16px; margin:24px 0 40px; }
+.cta-card { padding:20px; background:linear-gradient(135deg, rgba(123,97,255,0.08), rgba(45,217,224,0.06)); border:1px solid rgba(45,217,224,0.25); border-radius:var(--radius-lg); }
+.cta-card h3 { font-size:0.95rem; margin-bottom:8px; color:var(--text); font-weight:700; }
+.cta-card p { color:var(--text-muted); font-size:0.82rem; margin-bottom:14px; line-height:1.5; }
+.cta-btn { display:inline-block; background:var(--accent); color:#000; padding:8px 18px; border-radius:20px; font-size:0.78rem; font-weight:700; transition:opacity 0.15s; }
+.cta-btn:hover { opacity:0.88; }
+
+.post-footer { border-top:1px solid var(--border); padding:32px 24px; text-align:center; color:var(--text-dim); font-size:0.82rem; }
+.post-footer a { color:var(--accent); }
+
+@media (max-width:640px) {
+    .post-title { font-size:1.6rem; }
+    .stats-bar { gap:16px; }
+    .srv { flex-direction:column; align-items:flex-start; gap:8px; }
+    .srv-meta { width:100%; justify-content:space-between; }
+}
+    </style>
+    <script async defer src="https://scripts.simpleanalyticscdn.com/latest.js"></script>
+</head>
+<body>
+    <nav class="nav">
+        <a href="/" class="nav-logo">&#9889; Protodex</a>
+        <a href="/blog/">Blog</a>
+        <a href="/categories.html">Categories</a>
+        <a href="/submit.html">Submit Server</a>
+        <a href="https://github.com/LuciferForge/mcp-directory" target="_blank">GitHub</a>
+    </nav>
+
+    <div class="post-hero">
+        <span class="post-badge"><span class="pulse"></span> Weekly Roundup &#183; Issue #29 &#183; Dec 14, 2026</span>
+        <h1 class="post-title"><span class="gradient">20 Fresh</span> MCP Servers Discovered</h1>
+        <p class="post-subtitle">Our automated discovery engine indexed 20 new Model Context Protocol servers this week, featuring Upsonic & git-mcp. The Protodex registry now spans 31,469 verified servers.</p>
+    </div>
+
+    <div class="stats-bar">
+        <div class="stat"><div class="stat-value">31,469</div><div class="stat-label">Total Registry</div></div>
+        <div class="stat"><div class="stat-value">+20</div><div class="stat-label">New This Week</div></div>
+        <div class="stat"><div class="stat-value">16</div><div class="stat-label">Categories</div></div>
+        <div class="stat"><div class="stat-value">7,810</div><div class="stat-label">Top Highlight Stars</div></div>
+    </div>
+
+    <div class="post-body">
+        <h2>Fresh Servers This Week <span style="font-size:0.8rem;color:var(--text-dim);font-weight:400;">Guaranteed unfeatured</span></h2>
+        <p>Curated from the newest additions to the Protodex registry across multiple developer tooling disciplines.</p>
+        <div class="srv-grid"><a href="/servers/upsonic-upsonic.html" class="srv">
+  <span class="srv-rank">#01</span>
+  <div class="srv-info">
+    <div class="srv-name">Upsonic/Upsonic</div>
+    <div class="srv-desc">Agent Framework For Fintech and Banks</div>
+  </div>
+  <div class="srv-meta">
+    <span class="srv-stars">&#9733; 7,810</span>
+    <span class="srv-cat">AI/LLM</span>
+    <span class="srv-lang">Python</span>
+  </div>
+</a>
+<a href="/servers/idosal-git-mcp.html" class="srv">
+  <span class="srv-rank">#02</span>
+  <div class="srv-info">
+    <div class="srv-name">idosal/git-mcp</div>
+    <div class="srv-desc">Put an end to code hallucinations! GitMCP is a free, open-source, remote MCP server for any GitHub project</div>
+  </div>
+  <div class="srv-meta">
+    <span class="srv-stars">&#9733; 7,760</span>
+    <span class="srv-cat">AI/LLM</span>
+    <span class="srv-lang">TypeScript</span>
+  </div>
+</a>
+<a href="/servers/0x4m4-hexstrike-ai.html" class="srv">
+  <span class="srv-rank">#03</span>
+  <div class="srv-info">
+    <div class="srv-name">0x4m4/hexstrike-ai</div>
+    <div class="srv-desc">HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomousl...</div>
+  </div>
+  <div class="srv-meta">
+    <span class="srv-stars">&#9733; 7,434</span>
+    <span class="srv-cat">AI/LLM</span>
+    <span class="srv-lang">Python</span>
+  </div>
+</a>
+<a href="/servers/agentdeskai-browser-tools-mcp.html" class="srv">
+  <span class="srv-rank">#04</span>
+  <div class="srv-info">
+    <div class="srv-name">AgentDeskAI/browser-tools-mcp</div>
+    <div class="srv-desc">Monitor browser logs directly from Cursor and other MCP compatible IDEs.</div>
+  </div>
+  <div class="srv-meta">
+    <span class="srv-stars">&#9733; 7,121</span>
+    <span class="srv-cat">AI/LLM</span>
+    <span class="srv-lang">JavaScript</span>
+  </div>
+</a>
+<a href="/servers/mcpjam-inspector.html" class="srv">
+  <span class="srv-rank">#05</span>
+  <div class="srv-info">
+    <div class="srv-name">MCPJam/inspector</div>
+    <div class="srv-desc">Test &amp; Debug MCP servers, ChatGPT apps, and MCP Apps (ext-apps)</div>
+  </div>
+  <div class="srv-meta">
+    <span class="srv-stars">&#9733; 1,799</span>
+    <span class="srv-cat">Code/Dev Tools</span>
+    <span class="srv-lang">TypeScript</span>
+  </div>
+</a>
+<a href="/servers/modelcontextprotocol-mcpb.html" class="srv">
+  <span class="srv-rank">#06</span>
+  <div class="srv-info">
+    <div class="srv-name">modelcontextprotocol/mcpb</div>
+    <div class="srv-desc">Desktop Extensions: One-click local MCP server installation in desktop apps</div>
+  </div>
+  <div class="srv-meta">
+    <span class="srv-stars">&#9733; 1,768</span>
+    <span class="srv-cat">Code/Dev Tools</span>
+    <span class="srv-lang">TypeScript</span>
+  </div>
+</a>
+<a href="/servers/leonardsellem-n8n-mcp-server.html" class="srv">
+  <span class="srv-rank">#07</span>
+  <div class="srv-info">
+    <div class="srv-name">leonardsellem/n8n-mcp-server</div>
+    <div class="srv-desc">MCP server that provides tools and resources for interacting with n8n API</div>
+  </div>
+  <div class="srv-meta">
+    <span class="srv-stars">&#9733; 1,579</span>
+    <span class="srv-cat">Code/Dev Tools</span>
+    <span class="srv-lang">TypeScript</span>
+  </div>
+</a>
+<a href="/servers/gongrzhe-office-powerpoint-mcp-server.html" class="srv">
+  <span class="srv-rank">#08</span>
+  <div class="srv-info">
+    <div class="srv-name">GongRzhe/Office-PowerPoint-MCP-Server</div>
+    <div class="srv-desc">A MCP (Model Context Protocol) server for PowerPoint manipulation using python-pptx. This server provides tool...</div>
+  </div>
+  <div class="srv-meta">
+    <span class="srv-stars">&#9733; 1,578</span>
+    <span class="srv-cat">Code/Dev Tools</span>
+    <span class="srv-lang">Python</span>
+  </div>
+</a>
+<a href="/servers/metoro-io-mcp-golang.html" class="srv">
+  <span class="srv-rank">#09</span>
+  <div class="srv-info">
+    <div class="srv-name">metoro-io/mcp-golang</div>
+    <div class="srv-desc">Write Model Context Protocol servers in few lines of go code. Docs at https://mcpgolang.com . Created by https...</div>
+  </div>
+  <div class="srv-meta">
+    <span class="srv-stars">&#9733; 1,206</span>
+    <span class="srv-cat">Memory/Knowledge</span>
+    <span class="srv-lang">Go</span>
+  </div>
+</a>
+<a href="/servers/homeassistant-ai-ha-mcp.html" class="srv">
+  <span class="srv-rank">#10</span>
+  <div class="srv-info">
+    <div class="srv-name">homeassistant-ai/ha-mcp</div>
+    <div class="srv-desc">The Unofficial and Awesome Home Assistant MCP Server</div>
+  </div>
+  <div class="srv-meta">
+    <span class="srv-stars">&#9733; 1,196</span>
+    <span class="srv-cat">Other</span>
+    <span class="srv-lang">Python</span>
+  </div>
+</a>
+<a href="/servers/designcomputer-mysql-mcp-server.html" class="srv">
+  <span class="srv-rank">#11</span>
+  <div class="srv-info">
+    <div class="srv-name">designcomputer/mysql_mcp_server</div>
+    <div class="srv-desc">A Model Context Protocol (MCP) server that enables secure interaction with MySQL databases</div>
+  </div>
+  <div class="srv-meta">
+    <span class="srv-stars">&#9733; 1,160</span>
+    <span class="srv-cat">Database</span>
+    <span class="srv-lang">Python</span>
+  </div>
+</a>
+<a href="/servers/kimsungwhee-apple-docs-mcp.html" class="srv">
+  <span class="srv-rank">#12</span>
+  <div class="srv-info">
+    <div class="srv-name">kimsungwhee/apple-docs-mcp</div>
+    <div class="srv-desc">MCP server for Apple Developer Documentation - Search iOS/macOS/SwiftUI/UIKit docs, WWDC videos, Swift/Objecti...</div>
+  </div>
+  <div class="srv-meta">
+    <span class="srv-stars">&#9733; 1,141</span>
+    <span class="srv-cat">Memory/Knowledge</span>
+    <span class="srv-lang">TypeScript</span>
+  </div>
+</a>
+<a href="/servers/arabold-docs-mcp-server.html" class="srv">
+  <span class="srv-rank">#13</span>
+  <div class="srv-info">
+    <div class="srv-name">arabold/docs-mcp-server</div>
+    <div class="srv-desc">Grounded Docs MCP Server: Open-Source Alternative to Context7, Nia, and Ref.Tools</div>
+  </div>
+  <div class="srv-meta">
+    <span class="srv-stars">&#9733; 1,131</span>
+    <span class="srv-cat">Memory/Knowledge</span>
+    <span class="srv-lang">TypeScript</span>
+  </div>
+</a>
+<a href="/servers/jgravelle-jcodemunch-mcp.html" class="srv">
+  <span class="srv-rank">#14</span>
+  <div class="srv-info">
+    <div class="srv-name">jgravelle/jcodemunch-mcp</div>
+    <div class="srv-desc">Token-efficient MCP server for GitHub source code exploration via tree-sitter AST parsing</div>
+  </div>
+  <div class="srv-meta">
+    <span class="srv-stars">&#9733; 1,085</span>
+    <span class="srv-cat">API Integration</span>
+    <span class="srv-lang">Python</span>
+  </div>
+</a>
+<a href="/servers/sheshbabu-zen.html" class="srv">
+  <span class="srv-rank">#15</span>
+  <div class="srv-info">
+    <div class="srv-name">sheshbabu/zen</div>
+    <div class="srv-desc">Selfhosted notes app. Single golang binary, notes stored as markdown within SQLite, full-text search, very low...</div>
+  </div>
+  <div class="srv-meta">
+    <span class="srv-stars">&#9733; 1,060</span>
+    <span class="srv-cat">Database</span>
+    <span class="srv-lang">JavaScript</span>
+  </div>
+</a>
+<a href="/servers/miguelspizza-webmcp.html" class="srv">
+  <span class="srv-rank">#16</span>
+  <div class="srv-info">
+    <div class="srv-name">MiguelsPizza/WebMCP</div>
+    <div class="srv-desc">Bringing the power of MCP to the web</div>
+  </div>
+  <div class="srv-meta">
+    <span class="srv-stars">&#9733; 1,039</span>
+    <span class="srv-cat">Browser/Web</span>
+    <span class="srv-lang">TypeScript</span>
+  </div>
+</a>
+<a href="/servers/microsoft-lets-learn-mcp-python.html" class="srv">
+  <span class="srv-rank">#17</span>
+  <div class="srv-info">
+    <div class="srv-name">microsoft/lets-learn-mcp-python</div>
+    <div class="srv-desc">MCP Python Tutorial</div>
+  </div>
+  <div class="srv-meta">
+    <span class="srv-stars">&#9733; 1,038</span>
+    <span class="srv-cat">Other</span>
+    <span class="srv-lang">Python</span>
+  </div>
+</a>
+<a href="/servers/chatmcp-mcp-server-chatsum.html" class="srv">
+  <span class="srv-rank">#18</span>
+  <div class="srv-info">
+    <div class="srv-name">chatmcp/mcp-server-chatsum</div>
+    <div class="srv-desc">Query and Summarize your chat messages.</div>
+  </div>
+  <div class="srv-meta">
+    <span class="srv-stars">&#9733; 1,036</span>
+    <span class="srv-cat">Database</span>
+    <span class="srv-lang">TypeScript</span>
+  </div>
+</a>
+<a href="/servers/butterbase-ai-butterbase-oss.html" class="srv">
+  <span class="srv-rank">#19</span>
+  <div class="srv-info">
+    <div class="srv-name">butterbase-ai/butterbase-oss</div>
+    <div class="srv-desc">Open-source backend-as-a-service. Postgres, auth, storage, functions, AI gateway, MCP.</div>
+  </div>
+  <div class="srv-meta">
+    <span class="srv-stars">&#9733; 1,021</span>
+    <span class="srv-cat">Database</span>
+    <span class="srv-lang">TypeScript</span>
+  </div>
+</a>
+<a href="/servers/gyoridavid-short-video-maker.html" class="srv">
+  <span class="srv-rank">#20</span>
+  <div class="srv-info">
+    <div class="srv-name">gyoridavid/short-video-maker</div>
+    <div class="srv-desc">Creates short videos for TikTok, Instagram Reels, and YouTube Shorts using the Model Context Protocol (MCP) an...</div>
+  </div>
+  <div class="srv-meta">
+    <span class="srv-stars">&#9733; 1,020</span>
+    <span class="srv-cat">API Integration</span>
+    <span class="srv-lang">TypeScript</span>
+  </div>
+</a>
+</div>
+
+        <h2>Category Focus: Finance <span style="font-size:0.8rem;color:var(--text-dim);font-weight:400;">Weekly Spotlight</span></h2>
+        <p>A rotating deep dive into leading servers within the Finance ecosystem.</p>
+        <div class="srv-grid"><a href="/servers/luciferforge-polymarket-mcp.html" class="srv">
+  <span class="srv-rank">#1</span>
+  <div class="srv-info">
+    <div class="srv-name">LuciferForge/polymarket-mcp</div>
+    <div class="srv-desc">Live Polymarket prediction-market data, exposed as MCP tools for Claude, Cursor, and Cline</div>
+  </div>
+  <div class="srv-meta">
+    <span class="srv-stars">&#9733; 42</span>
+    <span class="srv-cat">Finance</span>
+  </div>
+</a>
+<a href="/servers/vbkotecha-agentservices-api.html" class="srv">
+  <span class="srv-rank">#2</span>
+  <div class="srv-info">
+    <div class="srv-name">vbkotecha/agentservices-api</div>
+    <div class="srv-desc">AgentServices — Premium APIs for AI Agents. Crypto data, marketing intelligence, dispute r</div>
+  </div>
+  <div class="srv-meta">
+    <span class="srv-stars">&#9733; 2</span>
+    <span class="srv-cat">Finance</span>
+  </div>
+</a>
+</div>
+
+        <h2>Explore by Category</h2>
+        <div class="cat-pills"><a href="/categories.html" class="cat-pill"><strong>12,635</strong> AI/LLM</a>
+<a href="/categories.html" class="cat-pill"><strong>6,035</strong> Other</a>
+<a href="/categories.html" class="cat-pill"><strong>3,303</strong> Code/Dev Tools</a>
+<a href="/categories.html" class="cat-pill"><strong>2,304</strong> API Integration</a>
+<a href="/categories.html" class="cat-pill"><strong>1,259</strong> Database</a>
+<a href="/categories.html" class="cat-pill"><strong>1,239</strong> Security</a>
+<a href="/categories.html" class="cat-pill"><strong>1,120</strong> Memory/Knowledge</a>
+<a href="/categories.html" class="cat-pill"><strong>1,004</strong> Browser/Web</a>
+<a href="/categories.html" class="cat-pill"><strong>622</strong> DevOps</a>
+<a href="/categories.html" class="cat-pill"><strong>557</strong> Search</a>
+<a href="/categories.html" class="cat-pill"><strong>551</strong> Data/Analytics</a>
+<a href="/categories.html" class="cat-pill"><strong>500</strong> File System</a>
+<a href="/categories.html" class="cat-pill"><strong>329</strong> Communication</a>
+<a href="/categories.html" class="cat-pill"><strong>5</strong> Finance</a>
+<a href="/categories.html" class="cat-pill"><strong>4</strong> Media</a>
+<a href="/categories.html" class="cat-pill"><strong>2</strong> Productivity</a>
+</div>
+        <p><a href="/categories.html">Browse all 16 categories on Protodex &#8594;</a></p>
+
+        <h2>Production Toolkits &amp; Quantitative Datasets</h2>
+        <div class="cta-stack">
+            <div class="cta-card">
+                <h3>&#128202; Polymarket Historical Dataset</h3>
+                <p>10.8M+ price ticks across 13,900+ prediction markets. 15-minute orderbook depth, CSV format. <strong>$19 one-time</strong>.</p>
+                <a href="https://manja8.gumroad.com/l/polymarket-data?utm_source=protodex&amp;utm_medium=blog&amp;utm_campaign=weekly-2026-12-14" target="_blank" class="cta-btn">Get Dataset &#8594;</a>
+            </div>
+            <div class="cta-card">
+                <h3>&#128187; Quant Algo Trading Engine</h3>
+                <p>Institutional Python trading harness with Dhan HQ, PropFirm Titan, and Polymarket arbitrage bot templates.</p>
+                <a href="https://manja8.gumroad.com/l/quant-algo-pack?utm_source=protodex&amp;utm_medium=blog&amp;utm_campaign=weekly-2026-12-14" target="_blank" class="cta-btn">View Quant Pack &#8594;</a>
+            </div>
+            <div class="cta-card">
+                <h3>&#9889; Fast-Track Verified Listing</h3>
+                <p>Get your MCP server indexed within 24 hours with a verified green security badge and prominent directory placement.</p>
+                <a href="/submit.html" class="cta-btn">Submit Server &#8594;</a>
+            </div>
+        </div>
+    </div>
+
+    <footer class="post-footer">
+        <p>Auto-generated weekly by Protodex Discovery Engine &middot; <a href="https://protodex.io">protodex.io</a> &middot; <a href="https://github.com/LuciferForge/mcp-directory">GitHub</a></p>
+    </footer>
+</body>
+</html>
