@@ -54979,7 +54979,7 @@
       "id": 689,
       "repo": "taskade/mcp",
       "name": "mcp",
-      "description": "\ud83e\udd16 Taskade MCP \u00b7 Official MCP server and OpenAPI to MCP codegen. Build AI agent tools from any OpenAPI API and connect to Claude, Cursor, and more.",
+      "description": "Official Taskade MCP server. Connect Claude, ChatGPT, Codex, Grok Build (formerly Cursor), VS Code and other MCP clients to Taskade projects, tasks, AI agents and automations.",
       "stars": 115,
       "language": "TypeScript",
       "topics": "ai,ai-agent,ai-agents,autonomous-agents,integrations,mcp,mcp-server,mcp-tools,model-context-protocol,model-context-protocol-server,model-context-protocol-servers,no-code-automation,openapi,openapi-codegen,openapi3,productivity,taskade,workflow,workflow-automation,workflows",
@@ -54990,7 +54990,16 @@
       "readme_excerpt": "",
       "url": "https://github.com/taskade/mcp",
       "security_scanned": 1,
-      "security_band": "red"
+      "security_band": "red",
+      "homepage": "https://www.taskade.com/mcp",
+      "docs_url": "https://www.taskade.com/docs/mcp",
+      "install_config": {
+        "mode": "remote",
+        "server_key": "taskade",
+        "transport": "http",
+        "url": "https://www.taskade.com/mcp",
+        "note": "Sign in with your Taskade account through OAuth. The hosted server needs no API key, and it works on every Taskade plan, Free included. For a client that runs only local stdio servers, run npx -y @taskade/mcp-server with a personal access token in TASKADE_API_KEY."
+      }
     },
     {
       "id": 1688,
