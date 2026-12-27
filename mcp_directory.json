@@ -285290,7 +285290,14 @@
       "readme_excerpt": "",
       "url": "https://github.com/mnemoverse/mcp-memory-server",
       "security_scanned": 0,
-      "security_band": null
+      "security_band": null,
+      "install_config": {
+        "mode": "remote",
+        "server_key": "mnemoverse",
+        "transport": "http",
+        "url": "https://mcp.mnemoverse.com/mcp",
+        "note": "Sign in with your Mnemoverse account via OAuth. No API key is needed for this hosted connection."
+      }
     },
     {
       "id": 12173,
