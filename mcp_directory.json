@@ -68609,18 +68609,19 @@
       "id": 15866,
       "repo": "silentnoisehun/microscope-memory",
       "name": "microscope-memory",
-      "description": "Hierarchical memory engine for AI agents. 9-level zoom (D0-D8), 13-layer consciousness architecture, sub-microsecond queries. Pure binary, mmap, SIMD. Spine Bridge REST API + MCP server. Zero JSON.",
-      "stars": 10,
+      "description": "Hierarchical memory engine for AI agents. 9-level zoom (D0-D8), 12 memory layers, 13 cognitive modules, sub-microsecond D0 coordinate lookup. Pure binary mmap/SIMD storage (zero JSON at storage layer). REST API + MCP server.",
+      "stars": 20,
       "language": "Rust",
       "topics": "",
       "tools": "",
       "category": "AI/LLM",
-      "last_updated": "2026-06-18T23:58:57Z",
+      "last_updated": "2026-12-26T14:38:37Z",
       "scraped_at": "2026-06-19T00:42:16.863669+00:00",
-      "readme_excerpt": "",
+      "readme_excerpt": "<p align=\"center\">\n  <img src=\"assets/banner.jpg\" alt=\"Microscope Memory\" width=\"100%\">\n</p>\n\n# \ud83e\udde0 Microscope Memory\n\n**A living, self-organizing cognitive memory engine for AI agents.**  \nNot a database. Not a vector store. A *system that learns, dreams, and remembers* \u2014 written in 103,570 lines of pure Rust (`src/**/*.rs`, 118 files, counted 2026-12-25).\n\n[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22983478.svg)](https://doi.org/10.5281/zenodo.22983478)\n[![Rust](https://img.shields.io/badge/Rust-1.91%2B-d74032?style=for-the-badge&logo=rust)](https://www.rust-lang.org/)\n[![License](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)](LICENSE)\n[![MCP Server](https://img.shields.io/badge/MCP-Server-orange?style=for-the-badge)](https://modelcontextprotocol.io)\n[![silentnoisehun/microscope-memory MCP server](https://glama.ai/mcp/servers/silentnoisehun/microscope-memory/badges/score.svg)](https://glama.ai/mcp/servers/silentnoisehun/microscope-memory)\n[![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/silentnoisehun/microscope-memory)\n[![ORCID](https://img.shields.io/badge/ORCID-0009--0003--3986--6039-60BE52?style=for-the",
       "url": "https://github.com/silentnoisehun/microscope-memory",
       "security_scanned": 1,
-      "security_band": "red"
+      "security_band": "red",
+      "build_page": true
     },
     {
       "id": 16556,
@@ -85574,18 +85575,25 @@
       "id": 19183,
       "repo": "mikrotik-mcp/mikrotik-mcp",
       "name": "mikrotik-mcp",
-      "description": "A Bun-native MCP server that turns one or more MikroTik routers into +790 tools your AI can drive. Firewall \u00b7 routing \u00b7 DHCP/DNS \u00b7 wireless \u00b7 QoS \u00b7 and a complete VPN suite \u2014 over SSH, with transactional Safe Mode.",
-      "stars": 5,
+      "description": "MikroTik MCP connects Claude, Codex and other MCP clients to one or more MikroTik routers. Inspect the network, investigate a connection, preview changes and verify the result. The server runs on Bun and uses SSH by default; no agent is required on the router.",
+      "stars": 52,
       "language": "TypeScript",
       "topics": "ai,mcp,mikrotik,mikrotik-mcp",
       "tools": "MIKROTIK_CONFIG_FILE,MIKROTIK_DASHBOARD__ENABLED,MIKROTIK_DEVICES,MIKROTIK_HOST,MIKROTIK_JUMP_HOST,MIKROTIK_KEY_FILENAME,MIKROTIK_KEY_PASSPHRASE,MIKROTIK_MCP__PORT,MIKROTIK_MCP__TRANSPORT,MIKROTIK_PASSWORD,MIKROTIK_PORT,MIKROTIK_PRIVATE_KEY,MIKROTIK_SSH__IDLE_TIMEOUT,MIKROTIK_SSH__KEEP_ALIVE,MIKROTIK_USERNAME,admin,stdio",
       "category": "AI/LLM",
-      "last_updated": "2026-07-08T00:32:43Z",
+      "last_updated": "2026-12-27T15:04:39Z",
       "scraped_at": "2026-07-08T00:37:58.877610+00:00",
       "readme_excerpt": "<div align=\"center\"> <img src=\"assets/logo.svg\" alt=\"@usex/mikrotik-mcp\" width=\"440\" /> <p><strong>A Bun-native MCP server that turns one or more MikroTik routers into 706 tools your AI can drive.</strong><br/> Firewall \u00b7 routing \u00b7 DHCP/DNS \u00b7 wireless \u00b7 QoS \u00b7 and a complete VPN suite \u2014 over SSH, with transactional Safe Mode.</p>",
       "url": "https://github.com/mikrotik-mcp/mikrotik-mcp",
       "security_scanned": 0,
-      "security_band": null
+      "security_band": null,
+      "install_config": {
+        "command": "bunx",
+        "args": [
+          "mikrotik-mcp"
+        ]
+      },
+      "build_page": true
     },
     {
       "id": 19210,
@@ -120226,23 +120234,6 @@
       "scraped_at": "2026-06-21T00:39:47.963952+00:00",
       "readme_excerpt": "Skills, hooks, and prompts that extend Claude Code. Installed via symlinks \u2014 `git pull` updates everything. LLM-assisted development increases entropy without guardrails. Models will push to main, overwrite protected files, skip tests, and commit secrets \u2014 not maliciously, but because nothing stops them. This toolkit is a local control layer: declarative skills define what the AI can do, hooks enforce what it can't.",
       "url": "https://github.com/kphutt/ai-toolkit",
-      "security_scanned": 0,
-      "security_band": null
-    },
-    {
-      "id": 16367,
-      "repo": "ali-master/mikrotik-mcp",
-      "name": "mikrotik-mcp",
-      "description": "A Bun-native MCP server that turns one or more MikroTik routers into 640 tools your AI can drive. Firewall \u00b7 routing \u00b7 DHCP/DNS \u00b7 wireless \u00b7 QoS \u00b7 and a complete VPN suite \u2014 over SSH, with transactional Safe Mode.",
-      "stars": 2,
-      "language": "TypeScript",
-      "topics": "ai,mcp,mikrotik,mikrotik-mcp",
-      "tools": "MIKROTIK_CONFIG_FILE,MIKROTIK_DEVICES,MIKROTIK_HOST,MIKROTIK_KEY_FILENAME,MIKROTIK_KEY_PASSPHRASE,MIKROTIK_MCP__PORT,MIKROTIK_MCP__TRANSPORT,MIKROTIK_PASSWORD,MIKROTIK_PORT,MIKROTIK_PRIVATE_KEY,MIKROTIK_USERNAME,admin,stdio",
-      "category": "AI/LLM",
-      "last_updated": "2026-06-20T22:47:15Z",
-      "scraped_at": "2026-06-21T00:41:40.544227+00:00",
-      "readme_excerpt": "<div align=\"center\"> <img src=\"assets/logo.svg\" alt=\"@usex/mikrotik-mcp\" width=\"440\" /> <p><strong>A Bun-native MCP server that turns one or more MikroTik routers into 640 tools your AI can drive.</strong><br/> Firewall \u00b7 routing \u00b7 DHCP/DNS \u00b7 wireless \u00b7 QoS \u00b7 and a complete VPN suite \u2014 over SSH, with transactional Safe Mode.</p>",
-      "url": "https://github.com/ali-master/mikrotik-mcp",
       "security_scanned": 0,
       "security_band": null
     },

@@ -185,13 +185,13 @@ def build_platform_home(servers, cat_counts) -> str:
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Protodex — AI Agent Security, API Marketplace &amp; Curated Stack Hub</title>
-  <meta name="description" content="Verify AI agent supply chains, query live /v1/attest security APIs, and deploy curated Cursor &amp; Claude stacks. Includes the 31,450+ MCP Server Directory." />
+  <title>Protodex — 31,450+ MCP Servers Directory, AI Agent Security &amp; Curated Stacks</title>
+  <meta name="description" content="Search 31,450+ verified Model Context Protocol (MCP) servers, run pre-flight AegisMesh security checks (/v1/attest), and deploy curated Cursor &amp; Claude stacks." />
   <link rel="canonical" href="https://protodex.io/" />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://protodex.io/" />
-  <meta property="og:title" content="Protodex — AI Agent Security, API Marketplace &amp; Curated Stack Hub" />
-  <meta property="og:description" content="Pre-flight supply-chain security for SKILL.md, .cursor/rules, and MCPs. Live /v1/attest APIs &amp; curated zero-bloat stacks." />
+  <meta property="og:title" content="Protodex — 31,450+ MCP Servers Directory, AI Agent Security &amp; Curated Stacks" />
+  <meta property="og:description" content="Search 31,450+ verified MCP servers, audit SKILL.md &amp; .cursor/rules for security risks, and test live /v1/attest APIs." />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:site" content="@gmanjuu" />
   <meta name="twitter:title" content="Protodex — AI Agent Security, APIs &amp; Curated Stacks" />
