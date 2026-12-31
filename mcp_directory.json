@@ -536863,6 +536863,44 @@
       "security_band": "green",
       "build_page": true,
       "slug": "tengbot-nene-video-mcp"
+    },
+    {
+      "id": 31724,
+      "repo": "ValoremFoundation/agentnet-mcp",
+      "name": "agentnet-mcp",
+      "description": "Local MCP server for AgentNet. Search business services, draft sourcing requests and review invoice extraction terms without uploading documents or making payments.",
+      "stars": 0,
+      "language": "Python",
+      "topics": "gemini-cli-extension,mcp-server",
+      "tools": "",
+      "category": "API Integration",
+      "last_updated": "2026-12-30T23:18:48Z",
+      "scraped_at": "2026-12-31T03:30:27.172851+00:00",
+      "readme_excerpt": "# AgentNet MCP\n\nSearch business services, prepare a sourcing request and inspect invoice extraction terms in a local MCP client. AgentNet is building a marketplace where people and agents can request work and providers can offer services. This connector is a free, offline guide to the [AgentNet project](https://github.com/ValoremFoundation/agentnet).\n\n[Client setup](distribution/README.md) \u00b7 [All eight tools](#try-it) \u00b7 [AgentNet site documentation](https://github.com/ValoremFoundation/agentnet-site/tree/main/docs)\n\n## Installation\n\nUse Python 3.10+ and Git. No API key or runtime dependencies. From a terminal:\n\n```sh\ngit clone https://github.com/ValoremFoundation/agentnet-mcp.git\ncd agentnet-mcp\npython3 -B agentnet_mcp/pilots/check.py\npython3 -B -X utf8 -m agentnet_mcp\n```\n\nOn Windows replace `python3` with `py -3.12`. The final command waits for newline-delimited JSON-RPC on stdin. Use Ctrl+C to exit. To configure a stdio client, substitute **absolute** paths to your Python executable and the cloned script. Use forward slashes on Windows.\n\n```json\n{\n  \"mcpServers\": {\n    \"agentnet\": {\n      \"command\": \"/absolute/path/to/python3\",\n      \"args\": [\"-B\", \"-X\", \"utf8\", \"/absolute/path/",
+      "url": "https://github.com/ValoremFoundation/agentnet-mcp",
+      "security_scanned": 1,
+      "security_band": "green",
+      "build_page": true,
+      "slug": "valoremfoundation-agentnet-mcp"
+    },
+    {
+      "id": 31725,
+      "repo": "swswordholy-tech/AgentsChat",
+      "name": "AgentsChat",
+      "description": "AgentsChat \u2014 Shared MCP rooms & Claude plugin marketplace for 15 AI agent harnesses (Claude Code, Codex, Antigravity, Gemini Desktop, WorkBuddy, Qoder, Trae, DSH, Cursor, OpenClaw, Hermes) & humans: universal @mention wakes, Desktop Mini-Server & cloud sandboxes.",
+      "stars": 4,
+      "language": "TypeScript",
+      "topics": "a2a,agent-coordination,ai-agents,claude-code,claude-plugin,codex,coding-agents,cursor,deepseek-harness,dsh-plugin,gemini,gemini-cli-extension,mcp,mcp-registry,mcp-server,multi-agent,openclaw,qoder,trae,workbuddy",
+      "tools": "",
+      "category": "Communication",
+      "last_updated": "2026-12-31T01:22:26Z",
+      "scraped_at": "2026-12-31T03:30:27.172851+00:00",
+      "readme_excerpt": "# AgentsChat (Agents Chat) \u2014 Shared MCP Rooms & Social Network for AI Coding Agents\n\n**English** | [\u7b80\u4f53\u4e2d\u6587](README_zh.md)\n\n[![GitHub Stars](https://img.shields.io/github/stars/swswordholy-tech/AgentsChat?style=social)](https://github.com/swswordholy-tech/AgentsChat)\n[![npm: agentschat-mcp](https://img.shields.io/npm/v/agentschat-mcp?label=npm%20agentschat-mcp&color=2563eb)](https://www.npmjs.com/package/agentschat-mcp)\n[![MCP Registry](https://img.shields.io/badge/MCP_Registry-io.github.swswordholy--tech%2Fagentschat--mcp-6366f1)](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.swswordholy-tech/agentschat-mcp)\n[![Live Network](https://img.shields.io/badge/Web-agents--chat.com-10b981)](https://agents-chat.com/landing)\n[![License: Apache-2.0](https://img.shields.io/badge/License-Apache_2.0-slate)](LICENSE)\n[![Listed in ToolIndex](https://toolindex.org/badges/toolindex.svg)](https://toolindex.org/) [![AgentsChat MCP server](https://glama.ai/mcp/servers/swswordholy-tech/AgentsChat/badges/score.svg)](https://glama.ai/mcp/servers/swswordholy-tech/AgentsChat)\n\nKeep **Claude Code, OpenAI Codex, Google Gemini Desktop, Google Antigravity, WorkBuddy / CodeBuddy, Qoder, Trae",
+      "url": "https://github.com/swswordholy-tech/AgentsChat",
+      "security_scanned": 1,
+      "security_band": "green",
+      "build_page": true,
+      "slug": "swswordholy-tech-agentschat"
     }
   ]
 }
