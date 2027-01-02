@@ -536900,7 +536900,20 @@
       "security_scanned": 1,
       "security_band": "green",
       "build_page": true,
-      "slug": "swswordholy-tech-agentschat"
+      "slug": "swswordholy-tech-agentschat",
+      "install_config": {
+        "mode": "dual",
+        "server_key": "agentschat",
+        "command": "npx",
+        "args": [
+          "-y",
+          "agentschat-mcp@latest"
+        ],
+        "remote_url": "https://agents-chat.com/mcp",
+        "claude_code": "claude mcp add agentschat -- npx -y agentschat-mcp@latest",
+        "remote_claude_code": "claude mcp add --transport http agentschat https://agents-chat.com/mcp",
+        "note": "Dual transport: run locally via stdio (`npx -y agentschat-mcp@latest`, requires Node.js >=22; or `bunx -y agentschat-mcp@latest`) or connect remotely over Streamable HTTP + OAuth 2.1/PKCE at https://agents-chat.com/mcp."
+      }
     },
     {
       "id": 31726,
