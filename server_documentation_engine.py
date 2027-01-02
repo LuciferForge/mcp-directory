@@ -9,6 +9,48 @@ import re
 
 # Comprehensive curated technical documentation for top/high-traffic MCP servers
 CURATED_SERVER_DOCS = {
+    "thejobsapi/mcp-server": {
+        "summary": "Open-source Node.js Model Context Protocol (MCP) server for The Jobs API. Lets AI assistants search employer job postings by title, city, remote availability, and country, autocomplete city names, inspect full job requirements, and open direct application links — including a free daily sample of 500 US job postings that works with no account or API key.",
+        "capabilities": [
+            "Search employer job postings by title, city, remote status, and country directly from Claude, Cursor, or any MCP client.",
+            "Autocomplete city names and switch countries seamlessly across multi-country job searches.",
+            "Read full job posting details, role requirements, and direct employer application links.",
+            "Try immediately with 500 free daily US job postings (no API key required) or connect your account key for full global search."
+        ],
+        "prompts": [
+            "Show me five remote jobs from the free US sample.",
+            "Which nursing jobs in Toronto mention weekend shifts?",
+            "Check country statistics and find senior backend engineer jobs in Austin."
+        ]
+    },
+    "blogmojo/runningcompass-connectors": {
+        "summary": "Official RunningCompass MCP connectors and hosted read-only Streamable HTTP server (https://mcp.runningcompass.com/mcp). Enables AI assistants like Cursor, Claude, Gemini CLI, Grok, and Kiro to search running and endurance events by city, date, or distance, retrieve race details, and check when registration opens — with no account or API key required.",
+        "capabilities": [
+            "Search running, marathon, half-marathon, and endurance events by city, date, or race distance.",
+            "Retrieve public event details, distances offered, and registration opening dates in real time.",
+            "Connect instantly over read-only Streamable HTTP (https://mcp.runningcompass.com/mcp) with no credentials or API key.",
+            "Use across Cursor, Claude Code, Gemini CLI extensions, Grok connectors, and Kiro Powers."
+        ],
+        "prompts": [
+            "Find upcoming running events in Hamburg and list the distances offered at each race.",
+            "Compare the Berlin and Frankfurt marathons and check when registration opens.",
+            "Show me half-marathons within Germany scheduled for next month."
+        ]
+    },
+    "xfeedapi/xfeedapi-mcp": {
+        "summary": "MIT-licensed MCP stdio proxy, CLI, and agent skills for the XFeedAPI Hosted MCP v2 service (https://mcp.xfeedapi.com/mcp). Exposes 22 active tools for reading public X (Twitter) profiles, timelines, advanced search results, replies, followers, trends, List timelines, and real-time monitors from Claude, Cursor, Windsurf, Codex, and OpenClaw.",
+        "capabilities": [
+            "Verify account credentials, credit balance, and rate limits for free with get_account (0 credits).",
+            "Run public X advanced search, read user profiles, page through user timelines, and hydrate tweets by ID.",
+            "Inspect direct tweet replies, public followers, trending topics by category, and X List timelines.",
+            "Configure real-time X monitors and delivery destinations over either local stdio (npx) or hosted Streamable HTTP."
+        ],
+        "prompts": [
+            "Call get_account to verify my XFeedAPI connection and check remaining credits.",
+            "Search recent X posts mentioning Model Context Protocol ordered by Top and summarize key takeaways.",
+            "Fetch the latest 10 tweets and profile stats for @protodex_io."
+        ]
+    },
     "n8n-io/n8n": {
         "summary": "n8n is a leading fair-code workflow automation platform with extensive native AI capabilities. When integrated as an MCP server, it allows AI agents like Claude Desktop, Cursor, and Claude Code to discover, trigger, configure, and monitor multi-step automated workflows across 400+ SaaS apps, databases, and APIs without manual context switching.",
         "capabilities": [

@@ -536317,7 +536317,7 @@
       "id": 31695,
       "repo": "blogmojo/runningcompass-connectors",
       "name": "runningcompass-connectors",
-      "description": "RunningCompass connectors for Gemini CLI and Kiro",
+      "description": "RunningCompass connectors and hosted read-only MCP server to find running events by city, date, or distance, retrieve race details, and check registration dates.",
       "stars": 0,
       "language": "TypeScript",
       "topics": "gemini-cli-extension",
@@ -536330,7 +536330,17 @@
       "security_scanned": 1,
       "security_band": "green",
       "build_page": true,
-      "slug": "blogmojo-runningcompass-connectors"
+      "slug": "blogmojo-runningcompass-connectors",
+      "verified_safe": true,
+      "homepage": "https://www.runningcompass.com/",
+      "install_config": {
+        "mode": "remote",
+        "server_key": "runningcompass",
+        "transport": "streamable-http",
+        "url": "https://mcp.runningcompass.com/mcp",
+        "claude_code": "claude mcp add --transport http runningcompass https://mcp.runningcompass.com/mcp",
+        "note": "Read-only Streamable HTTP MCP server \u2014 no RunningCompass account or API key required. Also supports Gemini CLI: `gemini extensions install https://github.com/blogmojo/runningcompass-connectors`."
+      }
     },
     {
       "id": 31696,
@@ -537033,7 +537043,55 @@
       "security_scanned": 1,
       "security_band": "green",
       "build_page": true,
-      "slug": "thejobsapi-mcp-server"
+      "slug": "thejobsapi-mcp-server",
+      "homepage": "https://thejobsapi.com",
+      "docs_url": "https://thejobsapi.com/docs/mcp",
+      "install_config": {
+        "mode": "stdio",
+        "server_key": "thejobsapi",
+        "command": "npx",
+        "args": [
+          "-y",
+          "--package=https://github.com/thejobsapi/mcp-server/releases/download/v1.1.0/thejobsapi-mcp-1.1.0.tgz",
+          "thejobsapi-mcp"
+        ],
+        "claude_code": "claude mcp add --transport stdio thejobsapi -- npx -y --package=https://github.com/thejobsapi/mcp-server/releases/download/v1.1.0/thejobsapi-mcp-1.1.0.tgz thejobsapi-mcp",
+        "note": "Requires Node.js 20+. Includes 500 free daily US job postings with no account or API key required; full multi-country search uses your The Jobs API key. Setup guide: https://thejobsapi.com/docs/mcp"
+      }
+    },
+    {
+      "id": 31733,
+      "repo": "xfeedapi/xfeedapi-mcp",
+      "name": "xfeedapi-mcp",
+      "description": "Search public X posts, read profiles, and page through timelines from an MCP client. MIT-licensed stdio proxy, CLI, and hosted Streamable HTTP MCP v2 server (22 active tools).",
+      "stars": 0,
+      "language": "TypeScript",
+      "topics": "agent-skills,ai-agents,claude,mcp,mcp-server,model-context-protocol,realtime-monitoring,sse,twitter-api,twitter-mcp,twitterapi-io-alternative,twitterapi-io-migration,webhooks,websocket,x-api",
+      "tools": "get_account,get_user_profile,get_user_tweets,search_tweets,get_tweets_by_ids,get_tweet_replies,get_user_followers,get_trends,get_list_tweets",
+      "category": "API Integration",
+      "last_updated": "2026-12-28T01:23:49Z",
+      "scraped_at": "2027-01-02T14:22:32.098585+00:00",
+      "readme_excerpt": "# xfeedapi-mcp\n\n[![Glama MCP](https://glama.ai/mcp/servers/xfeedapi/xfeedapi-mcp/badge)](https://glama.ai/mcp/servers/xfeedapi/xfeedapi-mcp)\n[![npm version](https://img.shields.io/npm/v/xfeedapi-mcp.svg)](https://www.npmjs.com/package/xfeedapi-mcp)\n[![Context7](https://img.shields.io/badge/Context7-Indexed-0ea5e9)](https://context7.com/xfeedapi/xfeedapi-mcp)\n[![MCPVault](https://img.shields.io/badge/MCPVault-Verified-10b981)](https://mcpvault.io/servers/xfeedapi-mcp)\n[![DevHunt](https://img.shields.io/badge/DevHunt-Featured-f97316)](https://devhunt.org/tool/xfeedapi)\n[![CI](https://github.com/xfeedapi/xfeedapi-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/xfeedapi/xfeedapi-mcp/actions/workflows/ci.yml)\n[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)\n\nMCP server, CLI, and agent skills for [XFeedAPI](https://xfeedapi.com): read public X (Twitter) profiles, timelines, advanced search, tweets by ID, replies, followers, trends, and List timelines from Claude, Cursor, Windsurf, OpenClaw, Codex, or any MCP client.\n\n- **Stdio proxy** for the hosted XFeedAPI MCP v2 server (`https://mcp.xfeedapi.com/mcp`, 25 tool definitions: **22 active** \u2014 1 free",
+      "url": "https://github.com/xfeedapi/xfeedapi-mcp",
+      "homepage": "https://xfeedapi.com",
+      "docs_url": "https://xfeedapi.com/docs/hosted-mcp",
+      "security_scanned": 1,
+      "security_band": "green",
+      "build_page": true,
+      "slug": "xfeedapi-xfeedapi-mcp",
+      "install_config": {
+        "mode": "dual",
+        "server_key": "xfeedapi",
+        "command": "npx",
+        "args": [
+          "-y",
+          "xfeedapi-mcp"
+        ],
+        "remote_url": "https://mcp.xfeedapi.com/mcp",
+        "claude_code": "claude mcp add xfeedapi npx -y xfeedapi-mcp",
+        "remote_claude_code": "claude mcp add --transport http xfeedapi https://mcp.xfeedapi.com/mcp --header \"X-API-Key: $XFEEDAPI_API_KEY\"",
+        "note": "Requires an XFeedAPI key (`xf_...`). Call `get_account` (0 credits) first to verify your connection. Setup guide: https://xfeedapi.com/docs/hosted-mcp"
+      }
     }
   ]
 }

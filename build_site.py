@@ -4871,9 +4871,12 @@ def main():
         s for s in data["servers"]
         if not is_excluded_repo(s.get("repo", ""), excluded_hashes)
         and "fourtrader" not in (s.get("repo", "").lower())
-        and not has_malicious_bait(
-            s.get("repo", ""),
-            (s.get("description") or "") + "\n" + (s.get("readme_excerpt") or ""),
+        and (
+            s.get("verified_safe")
+            or not has_malicious_bait(
+                s.get("repo", ""),
+                (s.get("description") or "") + "\n" + (s.get("readme_excerpt") or ""),
+            )
         )
     ]
     print(f"Loaded {len(servers)} screened servers (filtered {len(data['servers']) - len(servers)})")

@@ -1,9 +1,10 @@
 name: Sync Gumroad Sales & Active Sponsors
 
 on:
-  schedule:
-    # Run every 30 minutes 24/7 in GitHub cloud
-    - cron: '*/30 * * * *'
+  # Temporarily paused to stop 401 failure emails while GUMROAD_ACCESS_TOKEN is rotated.
+  # Uncomment once the new Gumroad Access Token is saved in GitHub Secrets.
+  # schedule:
+  #   - cron: '*/30 * * * *'
   workflow_dispatch:
 
 permissions:
